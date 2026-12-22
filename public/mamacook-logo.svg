@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" fill="none" role="img" aria-label="MAMA COOK 반찬 담아가는 곳">
+  <!-- MAMA -->
+  <text
+    x="148"
+    y="56"
+    text-anchor="end"
+    fill="#111111"
+    font-family="'Montserrat', 'Pretendard', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif"
+    font-size="40"
+    font-weight="300"
+    letter-spacing="2"
+  >MAMA</text>
+
+  <!-- Center Black Emblem Circle -->
+  <circle cx="203" cy="42" r="35" fill="#0A0A0A" />
+
+  <!-- Three minimalist white utensil icons matching the uploaded mark -->
+  <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Left ladle/spoon (P shape) -->
+    <path d="M189 60 V27 H192 C196.2 27 198.5 30 198.5 34.5 C198.5 39 196.2 42 192 42 H189" />
+    <!-- Center small oval spoon -->
+    <ellipse cx="203" cy="34.5" rx="3.4" ry="7.2" />
+    <line x1="203" y1="41.7" x2="203" y2="60" />
+    <!-- Right ladle/spoon (reversed P shape) -->
+    <path d="M217 60 V27 H214 C209.8 27 207.5 30 207.5 34.5 C207.5 39 209.8 42 214 42 H217" />
+  </g>
+
+  <!-- COOK -->
+  <text
+    x="256"
+    y="56"
+    text-anchor="start"
+    fill="#111111"
+    font-family="'Montserrat', 'Pretendard', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif"
+    font-size="40"
+    font-weight="300"
+    letter-spacing="2"
+  >COOK</text>
+
+  <!-- Korean tagline -->
+  <text
+    x="203"
+    y="98"
+    text-anchor="middle"
+    fill="#111111"
+    font-family="'Gowun Batang', 'Noto Serif KR', 'Batang', 'AppleMyungjo', Georgia, serif"
+    font-size="21"
+    font-weight="400"
+    letter-spacing="1.2"
+  >반찬 담아가는 곳</text>
+</svg>

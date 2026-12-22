@@ -1,0 +1,626 @@
+{
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "김지현",
+      "phone": "010-2345-6789",
+      "email": "jihyun.kim@example.com",
+      "gender": "female",
+      "birth_date": "1993-04-15",
+      "marketing_consent": true,
+      "purchase_count": 6,
+      "total_spent": 148200,
+      "last_order_at": "2026-11-08T11:20:00+09:00",
+      "memo": "산미 없는 고소한 원두 선호 (핸드드립 분쇄)",
+      "created_at": "2026-04-12T10:00:00+09:00",
+      "tags": [
+        "#고소한원두",
+        "#핸드드립",
+        "#VIP케어"
+      ],
+      "points": 4500,
+      "stamps": 9,
+      "avg_cycle_days": 25,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "SECRET3000"
+      ]
+    },
+    {
+      "id": "cust-2",
+      "name": "이준호",
+      "phone": "010-8765-4321",
+      "email": "junho.lee@example.com",
+      "gender": "male",
+      "birth_date": "1988-09-22",
+      "marketing_consent": true,
+      "purchase_count": 4,
+      "total_spent": 112000,
+      "last_order_at": "2026-11-02T15:40:00+09:00",
+      "memo": "콜드브루 원액 정기 구매 단골",
+      "created_at": "2026-05-18T14:30:00+09:00",
+      "tags": [
+        "#콜드브루",
+        "#정기재구매"
+      ],
+      "points": 2800,
+      "stamps": 6,
+      "avg_cycle_days": 14,
+      "last_contacted_at": null,
+      "coupons": [
+        "FREESHIP"
+      ]
+    },
+    {
+      "id": "cust-3",
+      "name": "박서연",
+      "phone": "010-3456-7890",
+      "email": "seoyeon.park@example.com",
+      "gender": "female",
+      "birth_date": "1984-11-03",
+      "marketing_consent": true,
+      "purchase_count": 3,
+      "total_spent": 74500,
+      "last_order_at": "2026-08-15T09:10:00+09:00",
+      "memo": "이탈 위기 단골 (마지막 구매 80일 경과!)",
+      "created_at": "2026-03-04T12:00:00+09:00",
+      "tags": [
+        "#이탈주의",
+        "#선물세트"
+      ],
+      "points": 1500,
+      "stamps": 4,
+      "avg_cycle_days": 30,
+      "last_contacted_at": null,
+      "coupons": [
+        "WINBACK5000",
+        "BIRTHDAY5000"
+      ]
+    },
+    {
+      "id": "cust-4",
+      "name": "최동훈",
+      "phone": "010-9988-7766",
+      "email": "donghoon.choi@example.com",
+      "gender": "male",
+      "birth_date": "1979-06-18",
+      "marketing_consent": true,
+      "purchase_count": 2,
+      "total_spent": 43800,
+      "last_order_at": "2026-08-25T18:05:00+09:00",
+      "memo": "드립백 선물세트 구매 이력",
+      "created_at": "2026-06-20T16:15:00+09:00",
+      "tags": [
+        "#선물세트",
+        "#드립백"
+      ],
+      "points": 1000,
+      "stamps": 3,
+      "avg_cycle_days": 35,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-5",
+      "name": "정유진",
+      "phone": "010-5432-1098",
+      "email": "yujin.jung@example.com",
+      "gender": "female",
+      "birth_date": "2001-02-14",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "회원가입 후 아직 첫 구매 전 (웰컴 쿠폰 타깃)",
+      "created_at": "2026-11-10T20:12:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#웰컴타깃"
+      ],
+      "points": 1000,
+      "stamps": 1,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    },
+    {
+      "id": "cust-6",
+      "name": "강민수",
+      "phone": "010-6677-8899",
+      "email": "minsu.kang@example.com",
+      "gender": "male",
+      "birth_date": "1972-11-24",
+      "marketing_consent": true,
+      "purchase_count": 5,
+      "total_spent": 135000,
+      "last_order_at": "2026-11-11T13:45:00+09:00",
+      "memo": "사무실 탕비실용 대량 구매 VIP",
+      "created_at": "2026-02-10T09:00:00+09:00",
+      "tags": [
+        "#대량구매",
+        "#고소한원두",
+        "#VIP케어"
+      ],
+      "points": 5200,
+      "stamps": 9,
+      "avg_cycle_days": 20,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "FREESHIP",
+        "BIRTHDAY5000"
+      ]
+    },
+    {
+      "id": "cust-7",
+      "name": "한소희",
+      "phone": "010-1122-3344",
+      "email": "sohee.han@example.com",
+      "gender": "female",
+      "birth_date": "1995-08-25",
+      "marketing_consent": true,
+      "purchase_count": 1,
+      "total_spent": 19800,
+      "last_order_at": "2026-08-02T11:30:00+09:00",
+      "memo": "여름 첫 구매 후 미방문",
+      "created_at": "2026-08-02T11:25:00+09:00",
+      "tags": [
+        "#이탈주의",
+        "#첫구매단독"
+      ],
+      "points": 500,
+      "stamps": 2,
+      "avg_cycle_days": 30,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-8",
+      "name": "윤태영",
+      "phone": "010-4455-6677",
+      "email": "taeyoung.yoon@example.com",
+      "gender": "male",
+      "birth_date": "1999-12-05",
+      "marketing_consent": false,
+      "purchase_count": 1,
+      "total_spent": 18500,
+      "last_order_at": "2026-10-29T17:00:00+09:00",
+      "memo": "마케팅 문자 수신 미동의",
+      "created_at": "2026-10-29T16:55:00+09:00",
+      "tags": [
+        "#수신미동의",
+        "#드립백"
+      ],
+      "points": 500,
+      "stamps": 2,
+      "avg_cycle_days": 20,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-9",
+      "name": "송하늘",
+      "phone": "010-7788-9900",
+      "email": "haneul.song@example.com",
+      "gender": "female",
+      "birth_date": "1991-05-19",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "어제 가입한 신규 관심 고객",
+      "created_at": "2026-11-11T21:30:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#웰컴타깃"
+      ],
+      "points": 1000,
+      "stamps": 0,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    },
+    {
+      "id": "cust-10",
+      "name": "오성진",
+      "phone": "010-3131-8282",
+      "email": "sungjin.oh@example.com",
+      "gender": "male",
+      "birth_date": "1968-03-11",
+      "marketing_consent": true,
+      "purchase_count": 8,
+      "total_spent": 214000,
+      "last_order_at": "2026-11-09T10:15:00+09:00",
+      "memo": "명절·연말 지인 선물세트 단골 구매",
+      "created_at": "2026-01-15T11:20:00+09:00",
+      "tags": [
+        "#선물세트",
+        "#대량구매",
+        "#VIP케어"
+      ],
+      "points": 7800,
+      "stamps": 8,
+      "avg_cycle_days": 28,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "SECRET3000"
+      ]
+    },
+    {
+      "id": "cust-11",
+      "name": "배수빈",
+      "phone": "010-5959-1414",
+      "email": "subin.bae@example.com",
+      "gender": "female",
+      "birth_date": "1982-10-08",
+      "marketing_consent": true,
+      "purchase_count": 2,
+      "total_spent": 56000,
+      "last_order_at": "2026-10-24T19:30:00+09:00",
+      "memo": "디카페인 원두 재구매 고객",
+      "created_at": "2026-07-09T13:10:00+09:00",
+      "tags": [
+        "#디카페인",
+        "#정기재구매"
+      ],
+      "points": 1600,
+      "stamps": 5,
+      "avg_cycle_days": 22,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-12",
+      "name": "임도현",
+      "phone": "010-2020-4848",
+      "email": "dohyun.lim@example.com",
+      "gender": "male",
+      "birth_date": "2002-09-03",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "인스타그램 광고 통해 단골 등록",
+      "created_at": "2026-11-12T09:40:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#인스타유입"
+      ],
+      "points": 1000,
+      "stamps": 1,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1",
+      "order_number": "GD-20261111-801",
+      "customer_id": "cust-6",
+      "customer_name": "강민수",
+      "customer_phone": "010-6677-8899",
+      "shipping_address": "서울 강남구 테헤란로 152, 8층 (커피메이커용 분쇄 요청)",
+      "product_id": "prod-1",
+      "product_name": "시그니처 벨벳 블렌드 원두 500g",
+      "quantity": 2,
+      "amount": 39600,
+      "payment_method": "토스페이먼츠 카드결제",
+      "status": "PAID",
+      "created_at": "2026-11-11T13:45:00+09:00"
+    },
+    {
+      "id": "ord-2",
+      "order_number": "GD-20261108-742",
+      "customer_id": "cust-1",
+      "customer_name": "김지현",
+      "customer_phone": "010-2345-6789",
+      "shipping_address": "서울 성동구 왕십리로 88, 102동 1403호 (핸드드립용 분쇄)",
+      "product_id": "prod-2",
+      "product_name": "로아크 모닝 스페셜티 드립백 선물세트 (14개입)",
+      "quantity": 1,
+      "amount": 18500,
+      "payment_method": "토스 간편결제",
+      "status": "SHIPPING",
+      "created_at": "2026-11-08T11:20:00+09:00"
+    },
+    {
+      "id": "ord-3",
+      "order_number": "GD-20261102-689",
+      "customer_id": "cust-2",
+      "customer_name": "이준호",
+      "customer_phone": "010-8765-4321",
+      "shipping_address": "경기 성남시 분당구 판교역로 235",
+      "product_id": "prod-3",
+      "product_name": "에티오피아 예가체프 콜드브루 원액 500ml",
+      "quantity": 2,
+      "amount": 33800,
+      "payment_method": "토스페이먼츠 카드결제",
+      "status": "COMPLETED",
+      "created_at": "2026-11-02T15:40:00+09:00"
+    }
+  ],
+  "crmLogs": [
+    {
+      "id": "log-1794489945768",
+      "segment_name": "전체 가두리 고객",
+      "message": "[로아크빈즈 ROAQBEANS] #{name} 단골님! 오늘 하루만 사용 가능한 단골 전용 3,000원 시크릿 할인 혜택을 챙겨드렸어요. 지금 자사몰에서 확인해 보세요!",
+      "recipient_count": 8,
+      "is_simulation": true,
+      "created_at": "2026-11-12T13:25:45.768Z"
+    },
+    {
+      "id": "log-1",
+      "segment_name": "👑 찐단골 VIP (3회 이상)",
+      "message": "[로아크빈즈 ROAQBEANS] #{name} 단골님! 비 오는 수요일, 갓 볶은 원두 생각나시죠? 오늘 밤 자정까지 VIP 전용 3,000원 시크릿 할인코드 [RAIN3000]을 드립니다.",
+      "recipient_count": 4,
+      "is_simulation": true,
+      "created_at": "2026-11-05T14:00:00+09:00"
+    }
+  ],
+  "popups": [
+    {
+      "id": "pop-1",
+      "badge": "마마쿡 단골 오픈 혜택",
+      "title": "마마쿡 단골 등록 시 첫 구매 할인 쿠폰 즉시 지급!",
+      "content": "자연에서 식탁으로, 반찬 담아가는 곳 마마쿡!\n지금 단골 등록하시고 제철 신메뉴 소식과 시크릿 쿠폰을 문자로 받아보세요.",
+      "image_url": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=900&q=80",
+      "button_text": "오늘의 반찬·메뉴 보러가기",
+      "link_url": "#products",
+      "theme": "emerald",
+      "is_active": true,
+      "created_at": "2026-12-22T09:00:00+09:00"
+    },
+    {
+      "id": "pop-2",
+      "badge": "창업 상담 안내",
+      "title": "착한 프랜차이즈 마마쿡 성공 창업 상담 1544-3028",
+      "content": "식재료 최적가 제공, 제품 원가 공개, 직영점 노하우 100% 공유!\n창업 절차와 비용이 궁금하시면 언제든 문의해 주세요.",
+      "image_url": "",
+      "button_text": "소식·문의 게시판 확인하기",
+      "link_url": "#board",
+      "theme": "light",
+      "is_active": false,
+      "created_at": "2026-12-20T11:00:00+09:00"
+    }
+  ],
+  "boardPosts": [
+    {
+      "id": "post-1",
+      "type": "notice",
+      "title": "[필독] 마마쿡 공식 단골 멤버십 & 오늘의 반찬 안내",
+      "content": "안녕하세요! 반찬 담아가는 곳 마마쿡(MAMA COOK)을 찾아주셔서 진심으로 감사합니다.\n\n1) 매일 아침 오픈 주방에서 200~300여 가지 반찬을 신선하게 조리합니다.\n2) 첫 단골 등록 시: 제철 메뉴 소식 및 게릴라 할인 쿠폰 문자 발송\n3) 가맹 창업 및 단체 주문 상담: 1544-3028\n\n언제나 어머니의 마음으로 건강한 식탁을 책임지겠습니다.",
+      "author_name": "마마쿡 본사",
+      "author_phone": "",
+      "is_pinned": true,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 128,
+      "created_at": "2026-12-20T10:00:00+09:00"
+    },
+    {
+      "id": "post-2",
+      "type": "notice",
+      "title": "제철 나물·국·찌개 신메뉴 입고 및 신선 포장 안내",
+      "content": "검증된 산지의 제철 식재료로 만든 나물·무침·조림과 얼큰 육개장, 돼지고기 김치찌개가 매일 오전 매장에서 신선하게 준비됩니다. 대량 주문이나 창업 상담은 아래 고객 문의 탭에 남겨주세요!",
+      "author_name": "마마쿡 본사",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 64,
+      "created_at": "2026-12-18T14:20:00+09:00"
+    },
+    {
+      "id": "post-3",
+      "type": "inquiry",
+      "title": "명절·가족모임용 잡채·제육볶음·전 세트 단체 예약 가능한가요?",
+      "content": "다음 주 주말 가족 모임 상차림으로 잡채와 반조리 제육볶음, 모둠전 세트를 단체 주문하고 싶습니다. 픽업 시간 조율이 가능한지 궁금합니다!",
+      "author_name": "박민재",
+      "author_phone": "010-3322-1100",
+      "is_pinned": false,
+      "reply_content": "안녕하세요 박민재 고객님! 단체 예약 가능하시며 원하시는 날짜와 시간에 맞춰 신선하게 조리해 드리겠습니다. 남겨주신 연락처로 상세 안내 문자 드렸습니다. 감사합니다!",
+      "replied_at": "2026-12-19T16:30:00+09:00",
+      "views": 31,
+      "created_at": "2026-12-19T15:10:00+09:00"
+    },
+    {
+      "id": "post-4",
+      "type": "inquiry",
+      "title": "신규 매장 가맹 창업 절차와 비용 상담 받고 싶습니다.",
+      "content": "수도권 주거 상권에 마마쿡 반찬가게 창업을 고민 중입니다. 중앙조리센터 지원 범위와 초기 창업 비용 안내를 받아볼 수 있을까요?",
+      "author_name": "이서윤",
+      "author_phone": "010-7744-8822",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 18,
+      "created_at": "2026-12-21T11:05:00+09:00"
+    },
+    {
+      "id": "post-free-1",
+      "type": "free",
+      "title": "마마쿡 한우 사골 곰탕 활용 꿀팁 공유해요!",
+      "content": "한우 사골 곰탕에 만두랑 떡국떡, 대파 송송 썰어 넣으니까 순식간에 든든한 떡만둣국 완성됐어요. 김치찌개 끓일 때도 육수로 반 팩 넣으면 감칠맛이 배가 되네요!",
+      "author_name": "윤지서(VIP)",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": "지서님 맛있는 활용 꿀팁 감사해요! 김치찌개 육수 활용법 정말 추천합니다 :)",
+      "replied_at": "2026-12-21T14:20:00+09:00",
+      "views": 47,
+      "likes": 14,
+      "comments": [
+        {
+          "id": "cmt-1",
+          "author_name": "송현아",
+          "content": "저도 지난주에 사골에 우거지 넣고 끓여봤는데 정말 진하고 맛있더라고요!",
+          "created_at": "2026-12-21T15:10:00+09:00"
+        },
+        {
+          "id": "cmt-2",
+          "author_name": "마마쿡 본사",
+          "content": "항상 사랑해 주셔서 감사합니다! 앞으로도 건강한 반찬으로 보답하겠습니다 😊",
+          "is_admin": true,
+          "created_at": "2026-12-21T16:05:00+09:00"
+        }
+      ],
+      "created_at": "2026-12-21T13:15:00+09:00"
+    },
+    {
+      "id": "post-free-2",
+      "type": "free",
+      "title": "평일 저녁 반찬 걱정 덜어주는 제육볶음+나물 조합 강추!",
+      "content": "퇴근하고 제육볶음(반조리) 후라이팬에 10분만 볶고 제철 나물 3종이랑 같이 차려내니 가족들이 식당에서 먹는 것 같다고 너무 좋아하네요.",
+      "author_name": "강태민",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 38,
+      "likes": 9,
+      "comments": [
+        {
+          "id": "cmt-3",
+          "author_name": "최유라",
+          "content": "저도 오늘 저녁에 마마쿡 들러서 제육볶음이랑 잡채 담아와야겠어요!",
+          "created_at": "2026-12-20T21:10:00+09:00"
+        }
+      ],
+      "created_at": "2026-12-20T19:40:00+09:00"
+    },
+    {
+      "id": "post-rev-1",
+      "type": "review",
+      "title": "얼큰하고 건더기 푸짐한 마마쿡 육개장!",
+      "content": "매일 아침 오픈 주방에서 조리해서 그런지 신선함이 남달라요. 국물 맛이 깔끔하고 깊어서 재구매 확정입니다.",
+      "author_name": "김하은",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": "하은님 소중한 후기 감사합니다! 앞으로도 정성껏 준비하겠습니다.",
+      "replied_at": "2026-12-21T18:00:00+09:00",
+      "views": 29,
+      "likes": 11,
+      "comments": [
+        {
+          "id": "cmt-4",
+          "author_name": "이하린",
+          "content": "사진 보니까 너무 맛있어 보여서 저도 바로 담아왔어요!",
+          "created_at": "2026-12-21T19:20:00+09:00"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+      "rating": 5,
+      "product_name": "진한 얼큰 육개장 (600g)",
+      "created_at": "2026-12-21T16:30:00+09:00"
+    },
+    {
+      "id": "post-rev-2",
+      "type": "review",
+      "title": "자극적이지 않고 건강한 제철 나물 3종",
+      "content": "어른들도 아이들도 모두 맛있게 먹었어요. 집밥 반찬으로 딱 좋습니다!",
+      "author_name": "정민호",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 21,
+      "likes": 7,
+      "image_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+      "rating": 5,
+      "product_name": "제철 모둠 나물·무침 3종 세트",
+      "created_at": "2026-12-20T10:15:00+09:00"
+    }
+  ],
+  "dailyMetrics": [
+    {
+      "date": "2026-11-06",
+      "visitors": 42,
+      "pageViews": 98,
+      "mobile": 31,
+      "desktop": 11
+    },
+    {
+      "date": "2026-11-07",
+      "visitors": 58,
+      "pageViews": 134,
+      "mobile": 44,
+      "desktop": 14
+    },
+    {
+      "date": "2026-11-08",
+      "visitors": 76,
+      "pageViews": 189,
+      "mobile": 59,
+      "desktop": 17
+    },
+    {
+      "date": "2026-11-09",
+      "visitors": 63,
+      "pageViews": 145,
+      "mobile": 48,
+      "desktop": 15
+    },
+    {
+      "date": "2026-11-10",
+      "visitors": 89,
+      "pageViews": 212,
+      "mobile": 67,
+      "desktop": 22
+    },
+    {
+      "date": "2026-11-11",
+      "visitors": 114,
+      "pageViews": 276,
+      "mobile": 86,
+      "desktop": 28
+    },
+    {
+      "date": "2026-11-12",
+      "visitors": 129,
+      "pageViews": 265,
+      "mobile": 71,
+      "desktop": 58
+    },
+    {
+      "date": "2026-11-13",
+      "visitors": 21,
+      "pageViews": 21,
+      "mobile": 0,
+      "desktop": 21
+    },
+    {
+      "date": "2026-11-14",
+      "visitors": 68,
+      "pageViews": 68,
+      "mobile": 0,
+      "desktop": 68
+    },
+    {
+      "date": "2026-12-22",
+      "visitors": 2,
+      "pageViews": 2,
+      "mobile": 0,
+      "desktop": 2
+    }
+  ],
+  "productClicks": [
+    {
+      "productId": "prod-1",
+      "clicks": 168
+    },
+    {
+      "productId": "prod-2",
+      "clicks": 124
+    },
+    {
+      "productId": "prod-3",
+      "clicks": 90
+    }
+  ],
+  "customCoupons": []
+}
