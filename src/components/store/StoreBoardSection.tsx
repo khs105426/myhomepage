@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import StudioIndexBadge from '@/components/store/StudioIndexBadge';
 import { BoardPostItem, StoreConfig, StoreLayoutStyle } from '@/types/store';
+import { EN_BOARD_POSTS, StoreLang } from '@/data/store-ui-en';
 
 interface StoreBoardSectionProps {
   primaryColor: string;
@@ -24,6 +25,7 @@ interface StoreBoardSectionProps {
   layoutStyle: StoreLayoutStyle;
   communityConfig?: StoreConfig['sections']['community'];
   showStudioIndex?: boolean;
+  lang?: StoreLang;
 }
 
 export default function StoreBoardSection({
@@ -32,7 +34,9 @@ export default function StoreBoardSection({
   layoutStyle,
   communityConfig,
   showStudioIndex = false,
+  lang = 'ko',
 }: StoreBoardSectionProps) {
+  const isEn = lang === 'en';
   const [posts, setPosts] = useState<BoardPostItem[]>([]);
   const [activeTab, setActiveTab] = useState<'all' | 'free' | 'notice' | 'inquiry'>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
@@ -199,10 +203,14 @@ export default function StoreBoardSection({
   const noticeCount = visiblePosts.filter((p) => p.type === 'notice').length;
   const inquiryCount = visiblePosts.filter((p) => p.type === 'inquiry').length;
 
-  const sectionTitle = communityConfig?.title || '단골 커뮤니티 · 공지·문의 게시판';
+  const sectionTitle =
+    communityConfig?.title ||
+    (isEn ? 'Community · Notices & Inquiries' : '단골 커뮤니티 · 공지·문의 게시판');
   const sectionSubtitle =
     communityConfig?.subtitle ||
-    '단골 고객님들의 자유로운 소통과 매장 공지사항, 1:1 문의를 한곳에서 나누세요.';
+    (isEn
+      ? 'Share tips, read announcements, and submit 1:1 inquiries.'
+      : '단골 고객님들의 자유로운 소통과 매장 공지사항, 1:1 문의를 한곳에서 나누세요.');
 
   const sectionBgClass =
     layoutStyle === 'editorial'
@@ -212,16 +220,25 @@ export default function StoreBoardSection({
       : 'border-t border-slate-200/80 bg-slate-50/70 py-16 sm:py-24';
 
   const tabs: { id: 'all' | 'free' | 'notice' | 'inquiry'; label: string }[] = [
-    { id: 'all', label: `전체 (${visiblePosts.length})` },
+    { id: 'all', label: isEn ? `All (${visiblePosts.length})` : `전체 (${visiblePosts.length})` },
   ];
   if (enableFreeBoard) {
-    tabs.push({ id: 'free', label: `🗣️ 단골 자유게시판 (${freeCount})` });
+    tabs.push({
+      id: 'free',
+      label: isEn ? `🗣️ Community (${freeCount})` : `🗣️ 단골 자유게시판 (${freeCount})`,
+    });
   }
   if (enableNotice) {
-    tabs.push({ id: 'notice', label: `📢 매장 공지사항 (${noticeCount})` });
+    tabs.push({
+      id: 'notice',
+      label: isEn ? `📢 Notices (${noticeCount})` : `📢 매장 공지사항 (${noticeCount})`,
+    });
   }
   if (enableQna) {
-    tabs.push({ id: 'inquiry', label: `💬 1:1 고객 문의 (${inquiryCount})` });
+    tabs.push({
+      id: 'inquiry',
+      label: isEn ? `💬 1:1 Inquiry (${inquiryCount})` : `💬 1:1 고객 문의 (${inquiryCount})`,
+    });
   }
 
   return (
@@ -269,7 +286,7 @@ export default function StoreBoardSection({
                 className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-semibold text-slate-800 shadow-xs transition hover:bg-slate-50"
               >
                 <Users className="h-3.5 w-3.5" style={{ color: primaryColor }} />
-                <span>단골 자유글 쓰기</span>
+                <span>{isEn ? 'Write Post' : '단골 자유글 쓰기'}</span>
               </button>
             )}
             {enableQna && (
@@ -280,7 +297,7 @@ export default function StoreBoardSection({
                 style={{ backgroundColor: primaryColor }}
               >
                 <PenSquare className="h-3.5 w-3.5" />
-                <span>1:1 문의하기</span>
+                <span>{isEn ? '1:1 Inquiry' : '1:1 문의하기'}</span>
               </button>
             )}
           </div>
@@ -317,11 +334,32 @@ export default function StoreBoardSection({
         >
           {filtered.length === 0 ? (
             <div className="py-12 text-center text-sm text-slate-400">
-              등록된 게시글이 없습니다. 첫 번째 글을 남겨 단골분들과 소통해 보세요!
+              {isEn
+                ? 'No posts yet. Start the conversation!'
+                : '등록된 게시글이 없습니다. 첫 번째 글을 남겨 단골분들과 소통해 보세요!'}
             </div>
           ) : (
             <div className="divide-y divide-slate-100">
-              {filtered.map((post, postIdx) => {
+              {filtered.map((rawPost, postIdx) => {
+                const tr = isEn ? EN_BOARD_POSTS[rawPost.id] : undefined;
+                const post: BoardPostItem = tr
+                  ? {
+                      ...rawPost,
+                      title: tr.title,
+                      content: tr.content,
+                      author_name: tr.author_name || rawPost.author_name,
+                      reply_content:
+                        tr.reply_content !== undefined
+                          ? tr.reply_content
+                          : rawPost.reply_content,
+                      comments: (rawPost.comments || []).map((cmt) => {
+                        const tc = tr.comments?.[cmt.id];
+                        return tc
+                          ? { ...cmt, author_name: tc.author_name, content: tc.content }
+                          : cmt;
+                      }),
+                    }
+                  : rawPost;
                 const isOpen = expandedId === post.id;
                 const isNotice = post.type === 'notice';
                 const isFree = post.type === 'free';
@@ -333,7 +371,7 @@ export default function StoreBoardSection({
                   <div key={post.id} id={`board-post-${post.id}`}>
                     <button
                       type="button"
-                      onClick={() => handleTogglePost(post)}
+                      onClick={() => handleTogglePost(rawPost)}
                       className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition hover:bg-slate-50/80 sm:px-6"
                     >
                       <div className="min-w-0 flex-1">
@@ -353,19 +391,25 @@ export default function StoreBoardSection({
                               ) : (
                                 <Megaphone className="h-3 w-3" />
                               )}
-                              {post.is_pinned ? '필독공지' : '공지'}
+                              {post.is_pinned
+                                ? isEn
+                                  ? 'Pinned'
+                                  : '필독공지'
+                                : isEn
+                                ? 'Notice'
+                                : '공지'}
                             </span>
                           ) : isFree ? (
                             <span className="inline-flex items-center gap-1 rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700">
-                              <Users className="h-3 w-3" /> 단골라운지
+                              <Users className="h-3 w-3" /> {isEn ? 'Community' : '단골라운지'}
                             </span>
                           ) : isAnswered ? (
                             <span className="inline-flex items-center gap-1 rounded-md bg-emerald-100 px-2 py-0.5 text-[11px] font-medium text-emerald-800">
-                              <CheckCircle2 className="h-3 w-3" /> 답변완료
+                              <CheckCircle2 className="h-3 w-3" /> {isEn ? 'Answered' : '답변완료'}
                             </span>
                           ) : (
                             <span className="inline-flex items-center gap-1 rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-800">
-                              <Clock className="h-3 w-3" /> 답변대기
+                              <Clock className="h-3 w-3" /> {isEn ? 'Pending' : '답변대기'}
                             </span>
                           )}
 
@@ -381,14 +425,25 @@ export default function StoreBoardSection({
                             }`}
                           >
                             <MessageCircle className="h-3 w-3" />
-                            {commentCount > 0 ? `댓글 ${commentCount}` : '댓글 쓰기'}
+                            {commentCount > 0
+                              ? isEn
+                                ? `${commentCount} comments`
+                                : `댓글 ${commentCount}`
+                              : isEn
+                              ? 'Comment'
+                              : '댓글 쓰기'}
                           </span>
                         </div>
 
                         <div className="mt-1 flex flex-wrap items-center gap-2.5 text-[11px] text-slate-400">
-                          <span>작성자: {post.author_name}</span>
+                          <span>
+                            {isEn ? 'By: ' : '작성자: '}
+                            {post.author_name}
+                          </span>
                           <span>·</span>
-                          <span>{new Date(post.created_at).toLocaleDateString('ko-KR')}</span>
+                          <span>
+                            {new Date(post.created_at).toLocaleDateString(isEn ? 'en-US' : 'ko-KR')}
+                          </span>
                           {likeCount > 0 && (
                             <>
                               <span>·</span>
@@ -429,12 +484,12 @@ export default function StoreBoardSection({
                                 likedIds[post.id] ? 'fill-rose-500 text-rose-500' : ''
                               }`}
                             />
-                            <span>공감하기 ({likeCount})</span>
+                            <span>{isEn ? `Like (${likeCount})` : `공감하기 (${likeCount})`}</span>
                           </button>
 
                           <span className="inline-flex items-center gap-1 text-xs text-slate-500">
                             <MessageCircle className="h-3.5 w-3.5" />
-                            댓글 {commentCount}개
+                            {isEn ? `${commentCount} comments` : `댓글 ${commentCount}개`}
                           </span>
                         </div>
 
@@ -443,7 +498,9 @@ export default function StoreBoardSection({
                           <div className="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4">
                             <div className="flex items-center gap-1.5 text-xs font-semibold text-emerald-800">
                               <MessageCircleQuestion className="h-4 w-4" />
-                              <span>↳ {brandName} 사장님 공식 답변</span>
+                              <span>
+                                ↳ {isEn ? `${brandName} Official Reply` : `${brandName} 사장님 공식 답변`}
+                              </span>
                             </div>
                             <p className="mt-2 whitespace-pre-line text-xs leading-relaxed text-slate-800 sm:text-sm">
                               {post.reply_content}
@@ -455,7 +512,7 @@ export default function StoreBoardSection({
                         <div className="mt-4 space-y-2.5 border-t border-slate-200/80 pt-4">
                           <p className="flex items-center gap-1.5 text-xs font-semibold text-slate-700">
                             <MessageCircle className="h-3.5 w-3.5 text-slate-500" />
-                            <span>실시간 댓글 ({commentCount})</span>
+                            <span>{isEn ? `Comments (${commentCount})` : `실시간 댓글 (${commentCount})`}</span>
                           </p>
 
                           {(post.comments || []).map((cmt) => {
@@ -476,12 +533,14 @@ export default function StoreBoardSection({
                                     </strong>
                                     {isOwner && (
                                       <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-medium text-white">
-                                        👑 사장님
+                                        {isEn ? '👑 HQ' : '👑 사장님'}
                                       </span>
                                     )}
                                   </div>
                                   <span>
-                                    {new Date(cmt.created_at).toLocaleDateString('ko-KR')}
+                                    {new Date(cmt.created_at).toLocaleDateString(
+                                      isEn ? 'en-US' : 'ko-KR'
+                                    )}
                                   </span>
                                 </div>
                                 <p className="mt-1 text-slate-700">{cmt.content}</p>
@@ -502,7 +561,7 @@ export default function StoreBoardSection({
                                   [post.id]: e.target.value,
                                 }))
                               }
-                              placeholder="닉네임"
+                              placeholder={isEn ? 'Name' : '닉네임'}
                               className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs sm:w-28"
                             />
                             <input
@@ -515,7 +574,11 @@ export default function StoreBoardSection({
                                   [post.id]: e.target.value,
                                 }))
                               }
-                              placeholder="따뜻한 댓글을 남겨주세요..."
+                              placeholder={
+                                isEn
+                                  ? 'Write a comment...'
+                                  : '따뜻한 댓글을 남겨주세요...'
+                              }
                               className="flex-1 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs"
                             />
                             <button
@@ -524,7 +587,15 @@ export default function StoreBoardSection({
                               className="inline-flex items-center justify-center gap-1 rounded-xl bg-slate-900 px-4 py-2 text-xs font-medium text-white hover:bg-slate-800 disabled:opacity-50"
                             >
                               <Send className="h-3 w-3" />
-                              <span>{commentBusyId === post.id ? '등록...' : '댓글 등록'}</span>
+                              <span>
+                                {commentBusyId === post.id
+                                  ? isEn
+                                    ? 'Posting...'
+                                    : '등록...'
+                                  : isEn
+                                  ? 'Post'
+                                  : '댓글 등록'}
+                              </span>
                             </button>
                           </form>
                         </div>
@@ -564,7 +635,7 @@ export default function StoreBoardSection({
                       : 'border border-slate-200 text-slate-600'
                   }`}
                 >
-                  🗣️ 단골 자유글
+                  {isEn ? '🗣️ Community Post' : '🗣️ 단골 자유글'}
                 </button>
               )}
               {enableQna && (
@@ -577,19 +648,27 @@ export default function StoreBoardSection({
                       : 'border border-slate-200 text-slate-600'
                   }`}
                 >
-                  💬 1:1 문의
+                  {isEn ? '💬 1:1 Inquiry' : '💬 1:1 문의'}
                 </button>
               )}
             </div>
 
             <h3 className="mt-3 text-lg font-semibold text-slate-900">
               {writeType === 'free'
-                ? '단골 라운지에 이야기 남기기'
+                ? isEn
+                  ? 'Share with the Community'
+                  : '단골 라운지에 이야기 남기기'
+                : isEn
+                ? 'Submit a 1:1 Inquiry'
                 : '사장님께 1:1 문의 남기기'}
             </h3>
             <p className="mt-1 text-xs text-slate-500">
               {writeType === 'free'
-                ? '사용 팁, 추천 조합, 방문 소감을 다른 단골분들과 자유롭게 나누세요.'
+                ? isEn
+                  ? 'Share cooking tips, favorite pairings, and reviews with fellow customers.'
+                  : '사용 팁, 추천 조합, 방문 소감을 다른 단골분들과 자유롭게 나누세요.'
+                : isEn
+                ? 'Ask about bulk orders, delivery schedules, or franchise opportunities.'
                 : '단체주문, 배송일정, 상품 궁금한 점을 남겨주시면 사장님이 직접 답변해 드립니다.'}
             </p>
 
@@ -597,20 +676,22 @@ export default function StoreBoardSection({
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 block text-xs font-medium text-slate-700">
-                    작성자 성함/닉네임 *
+                    {isEn ? 'Name / Nickname *' : '작성자 성함/닉네임 *'}
                   </label>
                   <input
                     type="text"
                     required
                     value={authorName}
                     onChange={(e) => setAuthorName(e.target.value)}
-                    placeholder="홍길동"
+                    placeholder={isEn ? 'Alex Kim' : '홍길동'}
                     className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm"
                   />
                 </div>
                 <div>
                   <label className="mb-1 block text-xs font-medium text-slate-700">
-                    연락처 ({writeType === 'inquiry' ? '답변 알림용' : '선택'})
+                    {isEn
+                      ? `Phone (${writeType === 'inquiry' ? 'for reply alerts' : 'optional'})`
+                      : `연락처 (${writeType === 'inquiry' ? '답변 알림용' : '선택'})`}
                   </label>
                   <input
                     type="tel"
@@ -623,7 +704,9 @@ export default function StoreBoardSection({
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-medium text-slate-700">제목 *</label>
+                <label className="mb-1 block text-xs font-medium text-slate-700">
+                  {isEn ? 'Title *' : '제목 *'}
+                </label>
                 <input
                   type="text"
                   required
@@ -631,7 +714,11 @@ export default function StoreBoardSection({
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder={
                     writeType === 'free'
-                      ? '예: 너무 만족스러워서 재구매 꿀팁 공유해요!'
+                      ? isEn
+                        ? 'e.g., Sharing my favorite banchan pairing!'
+                        : '예: 너무 만족스러워서 재구매 꿀팁 공유해요!'
+                      : isEn
+                      ? 'e.g., Bulk order / franchise inquiry'
                       : '예: 선물세트 대량 주문 관련 문의드립니다'
                   }
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm"
@@ -639,13 +726,15 @@ export default function StoreBoardSection({
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-medium text-slate-700">내용 *</label>
+                <label className="mb-1 block text-xs font-medium text-slate-700">
+                  {isEn ? 'Message *' : '내용 *'}
+                </label>
                 <textarea
                   rows={4}
                   required
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
-                  placeholder="이야기를 편하게 적어주세요."
+                  placeholder={isEn ? 'Write your message here.' : '이야기를 편하게 적어주세요.'}
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm"
                 />
               </div>
@@ -658,9 +747,15 @@ export default function StoreBoardSection({
               style={{ backgroundColor: primaryColor }}
             >
               {submitting
-                ? '등록 중...'
+                ? isEn
+                  ? 'Submitting...'
+                  : '등록 중...'
                 : writeType === 'free'
-                ? '자유게시판에 올리기'
+                ? isEn
+                  ? 'Post to Community'
+                  : '자유게시판에 올리기'
+                : isEn
+                ? 'Submit Inquiry'
                 : '문의글 등록하기'}
             </button>
           </form>

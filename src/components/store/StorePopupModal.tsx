@@ -3,9 +3,11 @@
 import React, { useEffect, useState } from 'react';
 import { X, ChevronLeft, ChevronRight, Sparkles, ArrowRight } from 'lucide-react';
 import { PopupItem, PopupTheme } from '@/types/store';
+import { EN_POPUPS, StoreLang } from '@/data/store-ui-en';
 
 interface StorePopupModalProps {
   primaryColor: string;
+  lang?: StoreLang;
 }
 
 const THEME_CLASSES: Record<
@@ -38,7 +40,7 @@ const THEME_CLASSES: Record<
   },
 };
 
-export default function StorePopupModal({ primaryColor }: StorePopupModalProps) {
+export default function StorePopupModal({ primaryColor, lang = 'ko' }: StorePopupModalProps) {
   const [popups, setPopups] = useState<PopupItem[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [visible, setVisible] = useState(false);
@@ -71,7 +73,9 @@ export default function StorePopupModal({ primaryColor }: StorePopupModalProps) 
 
   if (!visible || popups.length === 0) return null;
 
-  const current = popups[currentIndex] || popups[0];
+  const rawCurrent = popups[currentIndex] || popups[0];
+  const tr = lang === 'en' ? EN_POPUPS[rawCurrent.id] : undefined;
+  const current = tr ? { ...rawCurrent, ...tr } : rawCurrent;
   const themeStyle = THEME_CLASSES[current.theme || 'light'] || THEME_CLASSES.light;
 
   const handleHideToday = () => {
@@ -95,7 +99,7 @@ export default function StorePopupModal({ primaryColor }: StorePopupModalProps) 
           type="button"
           onClick={() => setVisible(false)}
           className="absolute right-3.5 top-3.5 z-10 rounded-full bg-black/20 p-2 text-white backdrop-blur-sm hover:bg-black/40"
-          aria-label="팝업 닫기"
+          aria-label={lang === 'en' ? 'Close popup' : '팝업 닫기'}
         >
           <X className="h-4 w-4" />
         </button>
@@ -169,14 +173,14 @@ export default function StorePopupModal({ primaryColor }: StorePopupModalProps) 
 
         <div className={`flex items-center justify-between px-6 py-3.5 text-xs font-semibold ${themeStyle.footer}`}>
           <button type="button" onClick={handleHideToday} className="hover:underline">
-            오늘 하루 보지 않기
+            {lang === 'en' ? 'Hide for today' : '오늘 하루 보지 않기'}
           </button>
           <button
             type="button"
             onClick={() => setVisible(false)}
             className="font-extrabold hover:underline"
           >
-            닫기
+            {lang === 'en' ? 'Close' : '닫기'}
           </button>
         </div>
       </div>

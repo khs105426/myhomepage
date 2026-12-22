@@ -21,6 +21,7 @@ import {
   StoreConfig,
   StoreLayoutStyle,
 } from '@/types/store';
+import { EN_BOARD_POSTS, StoreLang } from '@/data/store-ui-en';
 
 interface PhotoReviewSectionProps {
   photoReviewsConfig?: StoreConfig['sections']['photoReviews'];
@@ -29,6 +30,7 @@ interface PhotoReviewSectionProps {
   brandName: string;
   layoutStyle: StoreLayoutStyle;
   showStudioIndex?: boolean;
+  lang?: StoreLang;
 }
 
 interface UnifiedPhotoReview {
@@ -53,7 +55,9 @@ export default function PhotoReviewSection({
   brandName,
   layoutStyle,
   showStudioIndex = false,
+  lang = 'ko',
 }: PhotoReviewSectionProps) {
+  const isEn = lang === 'en';
   const [boardReviews, setBoardReviews] = useState<BoardPostItem[]>([]);
   const [likedIds, setLikedIds] = useState<Record<string, boolean>>({});
   const [localLikesOffset, setLocalLikesOffset] = useState<Record<string, number>>({});
@@ -99,23 +103,31 @@ export default function PhotoReviewSection({
   const mapBoardPostToReview = (
     p: BoardPostItem,
     likesOffset = 0
-  ): UnifiedPhotoReview => ({
-    id: p.id,
-    author: p.author_name || '단골고객',
-    productName: p.product_name || products[0]?.name || '시그니처 상품',
-    rating: p.rating || 5,
-    imageUrl:
-      p.image_url ||
-      products[0]?.imageUrl ||
-      'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80',
-    title: p.title,
-    content: p.content,
-    likes: (p.likes || 0) + likesOffset,
-    createdAt: p.created_at ? p.created_at.slice(0, 10) : '',
-    replyContent: p.reply_content,
-    comments: p.comments || [],
-    fromBoard: true,
-  });
+  ): UnifiedPhotoReview => {
+    const tr = isEn ? EN_BOARD_POSTS[p.id] : undefined;
+    const translatedComments = (p.comments || []).map((cmt) => {
+      const trCmt = tr?.comments?.[cmt.id];
+      return trCmt ? { ...cmt, author_name: trCmt.author_name, content: trCmt.content } : cmt;
+    });
+    return {
+      id: p.id,
+      author: tr?.author_name || p.author_name || (isEn ? 'Customer' : '단골고객'),
+      productName:
+        tr?.product_name || p.product_name || products[0]?.name || (isEn ? 'Signature Dish' : '시그니처 상품'),
+      rating: p.rating || 5,
+      imageUrl:
+        p.image_url ||
+        products[0]?.imageUrl ||
+        'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80',
+      title: tr?.title || p.title,
+      content: tr?.content || p.content,
+      likes: (p.likes || 0) + likesOffset,
+      createdAt: p.created_at ? p.created_at.slice(0, 10) : '',
+      replyContent: tr?.reply_content ?? p.reply_content,
+      comments: translatedComments,
+      fromBoard: true,
+    };
+  };
 
   const unifiedList: UnifiedPhotoReview[] = useMemo(() => {
     const boardMapped: UnifiedPhotoReview[] = boardReviews.map((p) =>
@@ -148,7 +160,7 @@ export default function PhotoReviewSection({
 
     return [...boardMapped, ...configMapped];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [boardReviews, photoReviewsConfig, products, localLikesOffset]);
+  }, [boardReviews, photoReviewsConfig, products, localLikesOffset, isEn]);
 
   if (photoReviewsConfig?.enabled === false) {
     return null;
@@ -159,10 +171,13 @@ export default function PhotoReviewSection({
   }
 
   const sectionTitle =
-    photoReviewsConfig?.title || '단골 고객님들의 실시간 포토 리뷰';
+    photoReviewsConfig?.title ||
+    (isEn ? 'Customer Photo Reviews' : '단골 고객님들의 실시간 포토 리뷰');
   const sectionSubtitle =
     photoReviewsConfig?.subtitle ||
-    '직접 받아보신 실물 인증샷과 솔직한 후기를 확인하세요.';
+    (isEn
+      ? 'Real photos and honest feedback from our customers.'
+      : '직접 받아보신 실물 인증샷과 솔직한 후기를 확인하세요.');
 
   const handleToggleLike = async (rev: UnifiedPhotoReview) => {
     if (likedIds[rev.id]) return;
@@ -272,7 +287,9 @@ export default function PhotoReviewSection({
         setContent('');
         setRating(5);
         setWriteOpen(false);
-        setSubmitMessage('소중한 포토 리뷰가 등록되었습니다!');
+        setSubmitMessage(
+          isEn ? 'Your photo review has been posted!' : '소중한 포토 리뷰가 등록되었습니다!'
+        );
         setTimeout(() => setSubmitMessage(null), 3500);
         await loadBoardReviews();
       }
@@ -332,7 +349,7 @@ export default function PhotoReviewSection({
             style={{ backgroundColor: primaryColor }}
           >
             <Camera className="h-4 w-4" />
-            <span>포토 후기 올리기</span>
+            <span>{isEn ? 'Write a Review' : '포토 후기 올리기'}</span>
           </button>
         </div>
 
@@ -346,7 +363,9 @@ export default function PhotoReviewSection({
         {unifiedList.length === 0 ? (
           <div className="mt-8 rounded-3xl border border-dashed border-slate-200 bg-slate-50/70 py-14 text-center">
             <p className="text-sm font-medium text-slate-500">
-              아직 등록된 포토 리뷰가 없습니다. 첫 번째 포토 후기의 주인공이 되어보세요!
+              {isEn
+                ? 'No photo reviews yet. Be the first to share yours!'
+                : '아직 등록된 포토 리뷰가 없습니다. 첫 번째 포토 후기의 주인공이 되어보세요!'}
             </p>
           </div>
         ) : (
@@ -450,7 +469,7 @@ export default function PhotoReviewSection({
                     className="rounded-full px-2.5 py-0.5 text-[11px] font-medium text-white"
                     style={{ backgroundColor: primaryColor }}
                   >
-                    실구매 포토후기
+                    {isEn ? 'Verified Review' : '실구매 포토후기'}
                   </span>
                   <div className="flex items-center gap-0.5 text-amber-400">
                     {Array.from({ length: selectedReview.rating }).map((_, idx) => (
@@ -460,7 +479,8 @@ export default function PhotoReviewSection({
                 </div>
 
                 <p className="mt-3 text-xs font-medium text-slate-500">
-                  구매 상품: {selectedReview.productName}
+                  {isEn ? 'Item: ' : '구매 상품: '}
+                  {selectedReview.productName}
                 </p>
                 {selectedReview.title && (
                   <h4 className="mt-1 text-base font-semibold text-slate-900">
@@ -475,7 +495,7 @@ export default function PhotoReviewSection({
                   <div className="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-3.5">
                     <p className="flex items-center gap-1.5 text-xs font-semibold text-emerald-800">
                       <MessageSquare className="h-3.5 w-3.5" />
-                      <span>{brandName} 사장님 답글</span>
+                      <span>{isEn ? `${brandName} Reply` : `${brandName} 사장님 답글`}</span>
                     </p>
                     <p className="mt-1 text-xs leading-relaxed text-slate-700">
                       {selectedReview.replyContent}
@@ -487,12 +507,18 @@ export default function PhotoReviewSection({
                 <div className="mt-4 space-y-2.5 border-t border-slate-100 pt-4">
                   <p className="flex items-center gap-1.5 text-xs font-semibold text-slate-700">
                     <MessageCircle className="h-3.5 w-3.5 text-slate-500" />
-                    <span>댓글 {selectedReview.comments.length}개</span>
+                    <span>
+                      {isEn
+                        ? `Comments (${selectedReview.comments.length})`
+                        : `댓글 ${selectedReview.comments.length}개`}
+                    </span>
                   </p>
 
                   {selectedReview.comments.length === 0 ? (
                     <p className="text-[11px] text-slate-400">
-                      아직 댓글이 없습니다. 첫 댓글을 남겨보세요!
+                      {isEn
+                        ? 'No comments yet. Leave the first comment!'
+                        : '아직 댓글이 없습니다. 첫 댓글을 남겨보세요!'}
                     </p>
                   ) : (
                     <div className="space-y-1.5">
@@ -515,7 +541,7 @@ export default function PhotoReviewSection({
                                 </strong>
                                 {isOwner && (
                                   <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[9px] font-semibold text-white">
-                                    👑 사장님
+                                    {isEn ? '👑 Owner' : '👑 사장님'}
                                   </span>
                                 )}
                               </div>
@@ -536,7 +562,7 @@ export default function PhotoReviewSection({
                         type="text"
                         value={reviewCommentAuthor}
                         onChange={(e) => setReviewCommentAuthor(e.target.value)}
-                        placeholder="닉네임"
+                        placeholder={isEn ? 'Name' : '닉네임'}
                         className="w-24 shrink-0 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs text-slate-900"
                       />
                       <input
@@ -544,7 +570,11 @@ export default function PhotoReviewSection({
                         required
                         value={reviewCommentText}
                         onChange={(e) => setReviewCommentText(e.target.value)}
-                        placeholder="포토 후기에 댓글을 남겨보세요..."
+                        placeholder={
+                          isEn
+                            ? 'Leave a comment on this review...'
+                            : '포토 후기에 댓글을 남겨보세요...'
+                        }
                         className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs text-slate-900"
                       />
                     </div>
@@ -554,7 +584,15 @@ export default function PhotoReviewSection({
                       className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-slate-900 py-2 text-xs font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
                     >
                       <Send className="h-3 w-3" />
-                      <span>{reviewCommentBusy ? '등록 중...' : '댓글 등록'}</span>
+                      <span>
+                        {reviewCommentBusy
+                          ? isEn
+                            ? 'Posting...'
+                            : '등록 중...'
+                          : isEn
+                          ? 'Post Comment'
+                          : '댓글 등록'}
+                      </span>
                     </button>
                   </form>
                 </div>
@@ -582,7 +620,11 @@ export default function PhotoReviewSection({
                       likedIds[selectedReview.id] ? 'fill-rose-500 text-rose-500' : ''
                     }`}
                   />
-                  <span>도움돼요 ({selectedReview.likes})</span>
+                  <span>
+                    {isEn
+                      ? `Helpful (${selectedReview.likes})`
+                      : `도움돼요 (${selectedReview.likes})`}
+                  </span>
                 </button>
               </div>
             </div>
@@ -605,29 +647,33 @@ export default function PhotoReviewSection({
               <X className="h-5 w-5" />
             </button>
 
-            <h3 className="text-lg font-semibold text-slate-900">📸 포토 리뷰 남기기</h3>
+            <h3 className="text-lg font-semibold text-slate-900">
+              {isEn ? '📸 Write a Photo Review' : '📸 포토 리뷰 남기기'}
+            </h3>
             <p className="mt-1 text-xs text-slate-500">
-              연락처를 함께 입력하시면 단골 고객 DB에 자동 적립되어 감사 쿠폰 알림을 받으실 수 있습니다.
+              {isEn
+                ? 'Optionally include your phone number to earn member thank-you coupon notifications.'
+                : '연락처를 함께 입력하시면 단골 고객 DB에 자동 적립되어 감사 쿠폰 알림을 받으실 수 있습니다.'}
             </p>
 
             <div className="mt-5 space-y-3.5">
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 block text-xs font-medium text-slate-700">
-                    작성자 성함 *
+                    {isEn ? 'Name *' : '작성자 성함 *'}
                   </label>
                   <input
                     type="text"
                     required
                     value={authorName}
                     onChange={(e) => setAuthorName(e.target.value)}
-                    placeholder="김단골"
+                    placeholder={isEn ? 'Jane Doe' : '김단골'}
                     className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-sm"
                   />
                 </div>
                 <div>
                   <label className="mb-1 block text-xs font-medium text-slate-700">
-                    연락처 (적립 쿠폰용)
+                    {isEn ? 'Phone (optional)' : '연락처 (적립 쿠폰용)'}
                   </label>
                   <input
                     type="tel"
@@ -642,7 +688,7 @@ export default function PhotoReviewSection({
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 block text-xs font-medium text-slate-700">
-                    구매 상품 선택
+                    {isEn ? 'Select Dish' : '구매 상품 선택'}
                   </label>
                   <select
                     value={productName}
@@ -658,7 +704,9 @@ export default function PhotoReviewSection({
                 </div>
 
                 <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-700">만족도 별점</label>
+                  <label className="mb-1 block text-xs font-medium text-slate-700">
+                    {isEn ? 'Rating' : '만족도 별점'}
+                  </label>
                   <div className="flex h-9 items-center gap-1 rounded-xl border border-slate-200 px-3">
                     {[1, 2, 3, 4, 5].map((star) => (
                       <button
@@ -682,7 +730,7 @@ export default function PhotoReviewSection({
 
               <div>
                 <ImagePickerField
-                  label="인증 사진 등록"
+                  label={isEn ? 'Upload Photo' : '인증 사진 등록'}
                   value={imageUrl}
                   onChange={setImageUrl}
                   maxWidth={800}
@@ -692,7 +740,9 @@ export default function PhotoReviewSection({
                 {/* 빠른 샘플 사진 선택 칩 */}
                 {products.length > 0 && (
                   <div className="mt-2 flex items-center gap-2 overflow-x-auto pb-1">
-                    <span className="shrink-0 text-[10px] text-slate-400">빠른 사진 선택:</span>
+                    <span className="shrink-0 text-[10px] text-slate-400">
+                      {isEn ? 'Quick select:' : '빠른 사진 선택:'}
+                    </span>
                     {products.slice(0, 4).map((prod) => (
                       <button
                         key={prod.id}
@@ -717,24 +767,30 @@ export default function PhotoReviewSection({
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-medium text-slate-700">한줄 제목</label>
+                <label className="mb-1 block text-xs font-medium text-slate-700">
+                  {isEn ? 'Title' : '한줄 제목'}
+                </label>
                 <input
                   type="text"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  placeholder="예: 선물했는데 너무 만족스럽네요!"
+                  placeholder={isEn ? 'e.g., Fresh and delicious!' : '예: 선물했는데 너무 만족스럽네요!'}
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-sm"
                 />
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-medium text-slate-700">상세 후기 *</label>
+                <label className="mb-1 block text-xs font-medium text-slate-700">
+                  {isEn ? 'Review *' : '상세 후기 *'}
+                </label>
                 <textarea
                   rows={3}
                   required
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
-                  placeholder="실물로 받아보신 소감을 솔직하게 적어주세요."
+                  placeholder={
+                    isEn ? 'Share your honest thoughts.' : '실물로 받아보신 소감을 솔직하게 적어주세요.'
+                  }
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-sm"
                 />
               </div>
@@ -746,7 +802,13 @@ export default function PhotoReviewSection({
               className="mt-5 w-full rounded-2xl py-3.5 text-sm font-semibold text-white shadow-md transition hover:opacity-95 disabled:opacity-50"
               style={{ backgroundColor: primaryColor }}
             >
-              {submitting ? '등록 중...' : '포토 리뷰 게시하기'}
+              {submitting
+                ? isEn
+                  ? 'Posting...'
+                  : '등록 중...'
+                : isEn
+                ? 'Submit Photo Review'
+                : '포토 리뷰 게시하기'}
             </button>
           </form>
         </div>

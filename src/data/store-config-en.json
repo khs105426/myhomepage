@@ -1,0 +1,282 @@
+{
+  "brand": {
+    "name": "MAMA COOK",
+    "slogan": "From Nature to Table · Home-Style Banchan Shop",
+    "category": "Premium Handmade Korean Side Dishes",
+    "layoutStyle": "minimal",
+    "primaryColor": "#2d5a3c",
+    "heroBadge": "From Nature to Table · Freshly Cooked Every Morning",
+    "heroTitle": "MAMA COOK,\nYour Home-Style Banchan Shop",
+    "heroSubtitle": "Guided by our belief that healthy meals begin with fresh ingredients,\nour master chefs with 20+ years of hotel experience prepare 200–300 freshly made Korean dishes every day.",
+    "heroImage": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1600&q=80",
+    "ctaText": "Explore Today's Menu",
+    "productSectionBadge": "MAMA COOK MENU",
+    "productSectionTitle": "Signature Banchan, Soups & Dishes",
+    "productSectionSubtitle": "From hearty soups and stews to seasonal namul, savory stir-fries, bone broth, and porridge — cooked fresh daily with farm-sourced ingredients.",
+    "navLabels": {
+      "products": "MENU",
+      "usp": "WHY US",
+      "about": "BRAND",
+      "photoReviews": "REVIEWS",
+      "community": "NEWS & INQUIRY"
+    }
+  },
+  "products": [
+    {
+      "id": "prod-mc1",
+      "badge": "Signature Soup",
+      "categoryTag": "Soups & Stews",
+      "name": "Spicy Beef Soup — Yukgaejang (600g)",
+      "summary": "Shredded beef, fernbrake, and bean sprouts simmered in a rich, savory broth",
+      "description": "Slow-simmered every morning in our open kitchen. Just heat and enjoy a comforting, hearty Korean meal at home.",
+      "originalPrice": 9500,
+      "price": 7900,
+      "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc2",
+      "badge": "Best Seller",
+      "categoryTag": "Soups & Stews",
+      "name": "Korean Pork Kimchi Stew (600g)",
+      "summary": "Well-aged kimchi and generous cuts of Korean pork simmered to perfection",
+      "description": "Deep, tangy kimchi flavor paired with tender savory pork — a timeless homemade classic that pairs perfectly with steamed rice.",
+      "originalPrice": 9000,
+      "price": 7500,
+      "imageUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc3",
+      "badge": "Made Daily",
+      "categoryTag": "Namul & Braised",
+      "name": "Seasonal Namul Trio Set",
+      "summary": "Bracken, bellflower root, and spinach seasoned fresh each morning",
+      "description": "Crisp textures with fragrant roasted sesame and perilla oil — wholesome everyday side dishes loved by all generations.",
+      "originalPrice": 12000,
+      "price": 9900,
+      "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc4",
+      "badge": "Main Dish",
+      "categoryTag": "Stir-Fry & Dishes",
+      "name": "Spicy Pork & Octopus Bulgogi (Semi-Prepared)",
+      "summary": "Aged in our signature sweet-and-spicy marinade — ready to sear in 10 minutes",
+      "description": "Fresh vegetables and tender meat prepped cleanly so you can serve a restaurant-quality Korean dinner in minutes.",
+      "originalPrice": 16500,
+      "price": 13900,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc5",
+      "badge": "Top Reorder",
+      "categoryTag": "Stir-Fry & Dishes",
+      "name": "Homestyle Glass Noodles — Japchae (300g)",
+      "summary": "Sweet potato noodles stir-fried with seasonal veggies, mushrooms, and beef",
+      "description": "Springy, flavorful noodles that stay delicious even after resting — ideal as a daily dish or for hosting guests.",
+      "originalPrice": 8500,
+      "price": 6900,
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc6",
+      "badge": "Nourishing Broth",
+      "categoryTag": "Broth & Porridge",
+      "name": "Korean Hanwoo Beef Bone Broth (3 Packs · 1.8kg)",
+      "summary": "Slow-boiled Hanwoo beef bones for a rich, clean, comforting everyday broth",
+      "description": "Versatile base for soups, rice cake soup, and family stews — a perennial pantry favorite among our regulars.",
+      "originalPrice": 24000,
+      "price": 18900,
+      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc7",
+      "badge": "Rice Thief",
+      "categoryTag": "Namul & Braised",
+      "name": "Braised Burdock & Stir-Fried Anchovies Set",
+      "summary": "Sweet-and-savory classic side dishes that brighten every meal and lunchbox",
+      "description": "Tender soy-glazed burdock paired with crisp stir-fried anchovies and shishito peppers for balanced flavor.",
+      "originalPrice": 9000,
+      "price": 7500,
+      "imageUrl": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?auto=format&fit=crop&w=1000&q=80",
+      "inStock": true
+    },
+    {
+      "id": "prod-mc8",
+      "badge": "Gentle Meal",
+      "categoryTag": "Broth & Porridge",
+      "name": "Abalone & Beef Vegetable Porridge Duo",
+      "summary": "Smooth, nourishing handmade porridge crafted with fresh abalone and veggies",
+      "description": "A gentle, comforting choice for busy mornings, recovery meals, seniors, and kids alike.",
+      "originalPrice": 15000,
+      "price": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1607301405390-d831c242f59b?auto=format&fit=crop&w=900&q=85",
+      "inStock": true
+    }
+  ],
+  "sections": {
+    "about": {
+      "enabled": true,
+      "badge": "BRAND STORY",
+      "title": "Grown in Nature, Served Fresh at Your Table!\nFour Seasons of Healthy Flavor",
+      "description": "Healthy food begins with fresh ingredients — that has been MAMA COOK's founding philosophy since day one.\nStarting with our Misa and Daechi stores in 2016, we achieved food manufacturing certification and franchise registration while staying true to direct farm sourcing and daily open-kitchen cooking.",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
+      "stats": [
+        {
+          "label": "Daily Fresh Dishes",
+          "value": "200–300+"
+        },
+        {
+          "label": "Master Chef Experience",
+          "value": "20+ yrs"
+        },
+        {
+          "label": "Established",
+          "value": "2016"
+        }
+      ]
+    },
+    "usp": {
+      "enabled": true,
+      "title": "Why Families Choose MAMA COOK",
+      "subtitle": "Three core pillars that deliver fresh, trustworthy Korean home cooking to every generation.",
+      "items": [
+        {
+          "icon": "Sparkles",
+          "title": "Cooked Fresh Daily in Open Kitchens",
+          "desc": "Rather than pre-packaged stock, we cook 200–300 side dishes fresh in-store every morning in transparent open kitchens."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Strict Central Culinary Center",
+          "desc": "Master chefs with 20+ years of hotel experience oversee ingredient inspection, recipes, and food safety standards."
+        },
+        {
+          "icon": "HeartHandshake",
+          "title": "Direct Sourcing & Fair Franchise",
+          "desc": "We source seasonal ingredients directly at optimal pricing and share transparent costs and flagship know-how with partners."
+        }
+      ]
+    },
+    "reviews": {
+      "enabled": true,
+      "title": "What Our Regulars Say",
+      "subtitle": "Real stories from families who bring MAMA COOK side dishes home every week.",
+      "items": [
+        {
+          "id": "rev-mc1",
+          "author": "Yeon K. · Regular",
+          "tag": "Yukgaejang & Namul",
+          "rating": 5,
+          "content": "Seeing the open kitchen gives me total confidence. The Yukgaejang and seasoned bracken taste just like my mom's home cooking."
+        },
+        {
+          "id": "rev-mc2",
+          "author": "Hoon P. · Customer",
+          "tag": "Pork Kimchi Stew",
+          "rating": 5,
+          "content": "As a working couple, picking up a stew and two or three banchan packs on the way home puts a complete dinner on the table in 10 minutes!"
+        },
+        {
+          "id": "rev-mc3",
+          "author": "Mi L. · VIP",
+          "tag": "Beef Broth & Japchae",
+          "rating": 5,
+          "content": "The Hanwoo bone broth is clean and rich with zero gamey taste — my kids love it. The japchae stays springy and delicious too."
+        }
+      ]
+    },
+    "photoReviews": {
+      "enabled": true,
+      "badge": "MAMA COOK TABLE",
+      "title": "Home Table Photo Reviews",
+      "subtitle": "Wholesome meals crafted by our customers with freshly packed MAMA COOK dishes.",
+      "items": [
+        {
+          "id": "prmc-1",
+          "author": "Yeon K. · VIP",
+          "productName": "Spicy Beef Soup — Yukgaejang (600g)",
+          "rating": 5,
+          "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+          "content": "Packed generously with beef and veggies — bold, hearty, and amazing for weekend mornings!",
+          "likes": 42,
+          "createdAt": "2026-12-18"
+        },
+        {
+          "id": "prmc-2",
+          "author": "Jung C. · Regular",
+          "productName": "Seasonal Namul Trio Set",
+          "rating": 5,
+          "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+          "content": "Nutty sesame aroma and mild seasoning — perfect for making quick bibimbap with the kids.",
+          "likes": 35,
+          "createdAt": "2026-12-15"
+        },
+        {
+          "id": "prmc-3",
+          "author": "Min O. · Customer",
+          "productName": "Korean Hanwoo Beef Bone Broth (3 Packs · 1.8kg)",
+          "rating": 5,
+          "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+          "content": "Top with chopped green onions and it's a comforting meal in minutes. Sent a set to my parents too!",
+          "likes": 29,
+          "createdAt": "2026-12-12"
+        },
+        {
+          "id": "prmc-4",
+          "author": "Hee J. · Regular",
+          "productName": "Spicy Pork & Octopus Bulgogi (Semi-Prepared)",
+          "rating": 5,
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+          "content": "Just 10 minutes in the pan for smoky, savory flavor — weeknight dinners have never been easier!",
+          "likes": 38,
+          "createdAt": "2026-12-09"
+        }
+      ]
+    },
+    "community": {
+      "enabled": true,
+      "badge": "STORY & INQUIRY",
+      "title": "News, Tips & Franchise Inquiries",
+      "subtitle": "Daily menu updates, recipe tips, bulk catering orders, and franchise consultations.",
+      "enableFreeBoard": true,
+      "enableNotice": true,
+      "enableQna": true
+    },
+    "faq": {
+      "enabled": true,
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "id": "faq-mc1",
+          "question": "What types of side dishes does MAMA COOK offer?",
+          "answer": "We prepare 200–300 dishes daily across 7 categories: Soups & Stews, Namul & Braised Dishes, Kimchi & Salted Dishes, Fish & Dried Goods, Stir-Fries & Mains, Bone Broth & Porridge, and Salads & Snacks."
+        },
+        {
+          "id": "faq-mc2",
+          "question": "When and how are the dishes cooked?",
+          "answer": "Every morning, our stores cook fresh in open kitchens using carefully sourced seasonal ingredients, backed by our Central Culinary Center led by master chefs with 20+ years of hotel experience."
+        },
+        {
+          "id": "faq-mc3",
+          "question": "How can I inquire about franchise opportunities or bulk orders?",
+          "answer": "Call our main consultation line at 1544-3028 or leave a note in the 1:1 Inquiry tab below for details on procedures, startup costs, and HQ support."
+        }
+      ]
+    }
+  },
+  "company": {
+    "companyName": "MAMA COOK Co., Ltd.",
+    "ceoName": "Jong-il Shin",
+    "businessNumber": "787-86-00552",
+    "phone": "1544-3028",
+    "address": "2494 Geumgang-ro, Naechon-myeon, Pocheon-si, Gyeonggi-do, Korea (Fax: 031-534-3232)",
+    "hours": "HQ & Franchise Consultation 09:00 - 18:00 KST (Store hours vary)",
+    "instagram": "@mamacook_official"
+  }
+}
