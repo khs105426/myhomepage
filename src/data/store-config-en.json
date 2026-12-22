@@ -1,13 +1,13 @@
 {
   "brand": {
     "name": "MAMA COOK",
-    "slogan": "From Nature to Table · Home-Style Banchan Shop",
+    "slogan": "Lotte Mia · Lotte Guri · Misa",
     "category": "Premium Handmade Korean Side Dishes",
     "layoutStyle": "minimal",
     "primaryColor": "#2d5a3c",
-    "heroBadge": "From Nature to Table · Freshly Cooked Every Morning",
-    "heroTitle": "MAMA COOK,\nYour Home-Style Banchan Shop",
-    "heroSubtitle": "Guided by our belief that healthy meals begin with fresh ingredients,\nour master chefs with 20+ years of hotel experience prepare 200–300 freshly made Korean dishes every day.",
+    "heroBadge": "Lotte Mia · Lotte Guri · Misa · Freshly Cooked Daily",
+    "heroTitle": "MAMA COOK,\nLotte Mia · Lotte Guri · Misa",
+    "heroSubtitle": "Guided by our belief that healthy meals begin with fresh ingredients,\nour three stores prepare freshly made Korean home-style dishes every morning.",
     "heroImage": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1600&q=80",
     "ctaText": "Explore Today's Menu",
     "productSectionBadge": "MAMA COOK MENU",
@@ -31,7 +31,7 @@
       "description": "Slow-simmered every morning in our open kitchen. Just heat and enjoy a comforting, hearty Korean meal at home.",
       "originalPrice": 9500,
       "price": 7900,
-      "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "/images/mamacook/yukgaejang.jpg",
       "inStock": true
     },
     {
@@ -43,7 +43,7 @@
       "description": "Deep, tangy kimchi flavor paired with tender savory pork — a timeless homemade classic that pairs perfectly with steamed rice.",
       "originalPrice": 9000,
       "price": 7500,
-      "imageUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/kimchijjigae.jpg",
       "inStock": true
     },
     {
@@ -55,7 +55,7 @@
       "description": "Crisp textures with fragrant roasted sesame and perilla oil — wholesome everyday side dishes loved by all generations.",
       "originalPrice": 12000,
       "price": 9900,
-      "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/spinach.jpg",
       "inStock": true
     },
     {
@@ -67,7 +67,7 @@
       "description": "Fresh vegetables and tender meat prepped cleanly so you can serve a restaurant-quality Korean dinner in minutes.",
       "originalPrice": 16500,
       "price": 13900,
-      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/jeyuk.jpg",
       "inStock": true
     },
     {
@@ -79,7 +79,7 @@
       "description": "Springy, flavorful noodles that stay delicious even after resting — ideal as a daily dish or for hosting guests.",
       "originalPrice": 8500,
       "price": 6900,
-      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/japchae.jpg",
       "inStock": true
     },
     {
@@ -91,7 +91,7 @@
       "description": "Versatile base for soups, rice cake soup, and family stews — a perennial pantry favorite among our regulars.",
       "originalPrice": 24000,
       "price": 18900,
-      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/sagol.jpg",
       "inStock": true
     },
     {
@@ -103,7 +103,7 @@
       "description": "Tender soy-glazed burdock paired with crisp stir-fried anchovies and shishito peppers for balanced flavor.",
       "originalPrice": 9000,
       "price": 7500,
-      "imageUrl": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?auto=format&fit=crop&w=1000&q=80",
+      "imageUrl": "/images/mamacook/myeolchi.jpg",
       "inStock": true
     },
     {
@@ -115,7 +115,7 @@
       "description": "A gentle, comforting choice for busy mornings, recovery meals, seniors, and kids alike.",
       "originalPrice": 15000,
       "price": 12500,
-      "imageUrl": "https://images.unsplash.com/photo-1607301405390-d831c242f59b?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/jeonbokjuk.jpg",
       "inStock": true
     }
   ],
@@ -123,21 +123,21 @@
     "about": {
       "enabled": true,
       "badge": "BRAND STORY",
-      "title": "Grown in Nature, Served Fresh at Your Table!\nFour Seasons of Healthy Flavor",
-      "description": "Healthy food begins with fresh ingredients — that has been MAMA COOK's founding philosophy since day one.\nStarting with our Misa and Daechi stores in 2016, we achieved food manufacturing certification and franchise registration while staying true to direct farm sourcing and daily open-kitchen cooking.",
+      "title": "Fresh Home-Style Korean Dishes\nAcross Our Three Locations",
+      "description": "Guided by our belief that healthy food starts with fresh ingredients,\nwe directly operate MAMA COOK Lotte Mia, Lotte Guri, and Misa stores — cooking wholesome side dishes fresh in open kitchens every morning. Drop by your nearest branch for a warm home-style meal.",
       "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
       "stats": [
+        {
+          "label": "Our Locations",
+          "value": "3 Stores"
+        },
         {
           "label": "Daily Fresh Dishes",
           "value": "200–300+"
         },
         {
-          "label": "Master Chef Experience",
-          "value": "20+ yrs"
-        },
-        {
-          "label": "Established",
-          "value": "2016"
+          "label": "Open Kitchen",
+          "value": "Daily"
         }
       ]
     },
@@ -153,13 +153,13 @@
         },
         {
           "icon": "ShieldCheck",
-          "title": "Strict Central Culinary Center",
-          "desc": "Master chefs with 20+ years of hotel experience oversee ingredient inspection, recipes, and food safety standards."
+          "title": "Trusted Ingredients & Clean Kitchens",
+          "desc": "All three locations — Lotte Mia, Lotte Guri, and Misa — uphold strict ingredient inspection and food hygiene standards."
         },
         {
           "icon": "HeartHandshake",
-          "title": "Direct Sourcing & Fair Franchise",
-          "desc": "We source seasonal ingredients directly at optimal pricing and share transparent costs and flagship know-how with partners."
+          "title": "Direct Sourcing & Fair Pricing",
+          "desc": "We source seasonal ingredients directly from trusted farms to serve fresh, wholesome dishes at honest prices."
         }
       ]
     },
@@ -202,7 +202,7 @@
           "author": "Yeon K. · VIP",
           "productName": "Spicy Beef Soup — Yukgaejang (600g)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+          "imageUrl": "/images/mamacook/yukgaejang.jpg",
           "content": "Packed generously with beef and veggies — bold, hearty, and amazing for weekend mornings!",
           "likes": 42,
           "createdAt": "2026-12-18"
@@ -212,7 +212,7 @@
           "author": "Jung C. · Regular",
           "productName": "Seasonal Namul Trio Set",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/gosari.jpg",
           "content": "Nutty sesame aroma and mild seasoning — perfect for making quick bibimbap with the kids.",
           "likes": 35,
           "createdAt": "2026-12-15"
@@ -222,7 +222,7 @@
           "author": "Min O. · Customer",
           "productName": "Korean Hanwoo Beef Bone Broth (3 Packs · 1.8kg)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/sagol.jpg",
           "content": "Top with chopped green onions and it's a comforting meal in minutes. Sent a set to my parents too!",
           "likes": 29,
           "createdAt": "2026-12-12"
@@ -232,7 +232,7 @@
           "author": "Hee J. · Regular",
           "productName": "Spicy Pork & Octopus Bulgogi (Semi-Prepared)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/jjusam.jpg",
           "content": "Just 10 minutes in the pan for smoky, savory flavor — weeknight dinners have never been easier!",
           "likes": 38,
           "createdAt": "2026-12-09"
@@ -242,8 +242,8 @@
     "community": {
       "enabled": true,
       "badge": "STORY & INQUIRY",
-      "title": "News, Tips & Franchise Inquiries",
-      "subtitle": "Daily menu updates, recipe tips, bulk catering orders, and franchise consultations.",
+      "title": "News, Tips & Customer Inquiries",
+      "subtitle": "Daily menu updates, recipe tips, bulk catering orders, and product inquiries.",
       "enableFreeBoard": true,
       "enableNotice": true,
       "enableQna": true
@@ -264,19 +264,19 @@
         },
         {
           "id": "faq-mc3",
-          "question": "How can I inquire about franchise opportunities or bulk orders?",
-          "answer": "Call our main consultation line at 1544-3028 or leave a note in the 1:1 Inquiry tab below for details on procedures, startup costs, and HQ support."
+          "question": "How can I inquire about bulk orders or group reservations?",
+          "answer": "Please call your preferred branch (Lotte Mia 02-944-2807 / Misa 031-793-3257 / Lotte Guri Dept. 031-550-7114) or leave a note in the 1:1 Inquiry tab below for details on quantities and pickup."
         }
       ]
     }
   },
   "company": {
-    "companyName": "MAMA COOK Co., Ltd.",
-    "ceoName": "Jong-il Shin",
-    "businessNumber": "787-86-00552",
-    "phone": "1544-3028",
-    "address": "2494 Geumgang-ro, Naechon-myeon, Pocheon-si, Gyeonggi-do, Korea (Fax: 031-534-3232)",
-    "hours": "HQ & Franchise Consultation 09:00 - 18:00 KST (Store hours vary)",
+    "companyName": "MAMA COOK Lotte Mia · Lotte Guri · Misa",
+    "ceoName": "Owner name to be updated",
+    "businessNumber": "Business reg. no. to be updated",
+    "phone": "Lotte Mia 02-944-2807 · Misa 031-793-3257",
+    "address": "Lotte Mia (62 Dobong-ro, Gangbuk-gu, Seoul B2) · Lotte Guri (261 Gyeongchun-ro, Guri-si) · Misa (212 Misagangbyeon-daero, Hanam-si)",
+    "hours": "Hours vary by branch (department store locations follow store holidays)",
     "instagram": "@mamacook_official"
   }
 }

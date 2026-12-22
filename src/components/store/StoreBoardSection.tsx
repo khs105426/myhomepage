@@ -668,7 +668,7 @@ export default function StoreBoardSection({
                   ? 'Share cooking tips, favorite pairings, and reviews with fellow customers.'
                   : '사용 팁, 추천 조합, 방문 소감을 다른 단골분들과 자유롭게 나누세요.'
                 : isEn
-                ? 'Ask about bulk orders, delivery schedules, or franchise opportunities.'
+                ? 'Ask about bulk orders, delivery schedules, or menu questions.'
                 : '단체주문, 배송일정, 상품 궁금한 점을 남겨주시면 사장님이 직접 답변해 드립니다.'}
             </p>
 
@@ -718,7 +718,7 @@ export default function StoreBoardSection({
                         ? 'e.g., Sharing my favorite banchan pairing!'
                         : '예: 너무 만족스러워서 재구매 꿀팁 공유해요!'
                       : isEn
-                      ? 'e.g., Bulk order / franchise inquiry'
+                      ? 'e.g., Bulk order / delivery inquiry'
                       : '예: 선물세트 대량 주문 관련 문의드립니다'
                   }
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm"

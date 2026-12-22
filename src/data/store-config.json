@@ -1,13 +1,13 @@
 {
   "brand": {
     "name": "마마쿡 (MAMA COOK)",
-    "slogan": "자연에서 식탁으로 · 반찬 담아가는 곳",
+    "slogan": "롯데미아점 · 롯데구리점 · 미사점",
     "category": "프리미엄 수제 반찬 전문점",
     "layoutStyle": "minimal",
     "primaryColor": "#2d5a3c",
-    "heroBadge": "자연에서 식탁으로 · 매일 아침 오픈 주방 직접 조리",
-    "heroTitle": "반찬 담아가는 곳, 마마쿡\n매일 아침 갓 만든 건강한 집밥",
-    "heroSubtitle": "신선한 재료에서 건강한 음식이 나온다는 창업이념 아래,\n호텔 20년 경력 마스터 셰프와 중앙조리센터가 검증한 200~300여 가지 반찬을 매일 정성껏 준비합니다.",
+    "heroBadge": "롯데미아점 · 롯데구리점 · 미사점 · 매일 아침 직접 조리",
+    "heroTitle": "반찬 담아가는 곳, 마마쿡\n롯데미아 · 롯데구리 · 미사점",
+    "heroSubtitle": "신선한 재료에서 건강한 음식이 나온다는 믿음으로,\n롯데미아점·롯데구리점·미사점 3개 매장에서 매일 아침 갓 만든 반찬을 정성껏 준비합니다.",
     "heroImage": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1600&q=80",
     "ctaText": "오늘의 반찬·메뉴 보기",
     "productSectionBadge": "MAMA COOK MENU",
@@ -31,7 +31,7 @@
       "description": "매일 아침 오픈 주방에서 직접 우려낸 진한 육수로 집에서 데우기만 하면 든든한 한 끼가 완성됩니다.",
       "originalPrice": 9500,
       "price": 7900,
-      "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "/images/mamacook/yukgaejang.jpg",
       "inStock": true
     },
     {
@@ -43,7 +43,7 @@
       "description": "깊게 익힌 김치의 시원한 감칠맛과 고소한 육즙이 어우러져 밥 한 공기 뚝딱 비우는 대표 메뉴입니다.",
       "originalPrice": 9000,
       "price": 7500,
-      "imageUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/kimchijjigae.jpg",
       "inStock": true
     },
     {
@@ -55,7 +55,7 @@
       "description": "재료 본연의 아삭한 식감과 고소한 들기름·참기름 향을 살려 아이부터 어른까지 부담 없이 즐깁니다.",
       "originalPrice": 12000,
       "price": 9900,
-      "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/spinach.jpg",
       "inStock": true
     },
     {
@@ -67,7 +67,7 @@
       "description": "퇴근 후 10분 만에 근사한 집밥 한상을 차릴 수 있도록 신선한 채소와 고기를 깔끔하게 손질했습니다.",
       "originalPrice": 16500,
       "price": 13900,
-      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/jeyuk.jpg",
       "inStock": true
     },
     {
@@ -79,7 +79,7 @@
       "description": "시간이 지나도 쉽게 불지 않고 탱글한 당면과 아삭한 채소가 어우러져 손님 초대용으로도 좋습니다.",
       "originalPrice": 8500,
       "price": 6900,
-      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/japchae.jpg",
       "inStock": true
     },
     {
@@ -91,7 +91,7 @@
       "description": "각종 찌개·떡국 육수로도 활용도가 높아 냉장고에 떨어질 새 없이 쟁여두시는 단골 1순위 메뉴입니다.",
       "originalPrice": 24000,
       "price": 18900,
-      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/sagol.jpg",
       "inStock": true
     },
     {
@@ -103,7 +103,7 @@
       "description": "달콤짭짤한 간장 양념이 촉촉하게 배어 도시락 반찬과 매일 먹는 밑반찬으로 꾸준히 사랑받습니다.",
       "originalPrice": 9000,
       "price": 7500,
-      "imageUrl": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?auto=format&fit=crop&w=1000&q=80",
+      "imageUrl": "/images/mamacook/myeolchi.jpg",
       "inStock": true
     },
     {
@@ -115,7 +115,7 @@
       "description": "바쁜 아침 식사 대용부터 어르신·아이 보양식까지 부드럽고 고소하게 즐기실 수 있습니다.",
       "originalPrice": 15000,
       "price": 12500,
-      "imageUrl": "https://images.unsplash.com/photo-1607301405390-d831c242f59b?auto=format&fit=crop&w=900&q=85",
+      "imageUrl": "/images/mamacook/jeonbokjuk.jpg",
       "inStock": true
     }
   ],
@@ -123,21 +123,21 @@
     "about": {
       "enabled": true,
       "badge": "BRAND STORY",
-      "title": "자연에서 키워 건강하게 식탁까지!\n4계절 풍미와 영양을 담은 마마쿡",
-      "description": "신선한 재료에서 건강한 음식이 나온다는 것은 마마쿡의 창업이념입니다.\n2016년 미사점·대치점 오픈을 시작으로 식품제조 가공업 등록과 상표·프랜차이즈 등록을 거쳐 성장한 (주)마마쿡은 검증된 산지의 엄선된 식재료와 매일 아침 오픈된 주방 조리 원칙을 타협 없이 지켜오고 있습니다.",
+      "title": "우리 동네 3개 매장에서 만나는\n매일 아침 갓 만든 건강한 집밥",
+      "description": "신선한 재료에서 건강한 음식이 나온다는 믿음으로,\n마마쿡 롯데미아점·롯데구리점·미사점 3개 지점을 직접 운영하며 매일 아침 오픈 주방에서 정성껏 조리한 반찬을 선보입니다. 가까운 지점에서 따뜻한 집밥을 편하게 담아 가세요.",
       "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
       "stats": [
+        {
+          "label": "운영 지점",
+          "value": "3개점"
+        },
         {
           "label": "매일 조리 반찬 수",
           "value": "200~300+"
         },
         {
-          "label": "마스터 셰프 경력",
-          "value": "20년+"
-        },
-        {
-          "label": "브랜드 설립",
-          "value": "2016"
+          "label": "오픈 주방 조리",
+          "value": "매일 아침"
         }
       ]
     },
@@ -153,13 +153,13 @@
         },
         {
           "icon": "ShieldCheck",
-          "title": "엄격 & 철저한 중앙조리센터",
-          "desc": "호텔 20년 경력의 마스터 셰프와 10년 이상 조리 경력 셰프진이 신선한 원재료 구매부터 식품 안전성까지 보증합니다."
+          "title": "엄선된 식재료 & 철저한 위생 관리",
+          "desc": "검증된 산지의 신선한 원재료와 위생적인 조리 원칙을 롯데미아점·롯데구리점·미사점 전 지점에서 동일하게 지킵니다."
         },
         {
           "icon": "HeartHandshake",
-          "title": "산지 직거래 & 착한 프랜차이즈",
-          "desc": "검증된 산지의 제철 식재료를 최적가로 공급하고 제품 원가 공개, 가맹점 우선, 직영점 노하우를 100% 공유합니다."
+          "title": "산지 직거래 & 합리적인 가격",
+          "desc": "검증된 산지의 제철 식재료를 최적가로 들여와 신선하고 든든한 집밥 반찬을 합리적인 가격에 제공합니다."
         }
       ]
     },
@@ -202,7 +202,7 @@
           "author": "김*연 VIP",
           "productName": "진한 얼큰 육개장 (600g)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+          "imageUrl": "/images/mamacook/yukgaejang.jpg",
           "content": "건더기가 정말 실하게 들어있고 얼큰해서 주말 아침 해장국으로도 최고예요!",
           "likes": 42,
           "createdAt": "2026-12-18"
@@ -212,7 +212,7 @@
           "author": "최*정 단골님",
           "productName": "제철 모둠 나물·무침 3종 세트",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/gosari.jpg",
           "content": "참기름 향이 고소하고 간이 세지 않아 아이들과 비빔밥 해 먹기 딱 좋습니다.",
           "likes": 35,
           "createdAt": "2026-12-15"
@@ -222,7 +222,7 @@
           "author": "오*민 고객님",
           "productName": "진국 한우 사골 곰탕 3팩 (총 1.8kg)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/sagol.jpg",
           "content": "대파 듬뿍 넣고 끓여주면 든든한 보양식 완성! 부모님 댁에도 선물해 드렸어요.",
           "likes": 29,
           "createdAt": "2026-12-12"
@@ -232,7 +232,7 @@
           "author": "정*희 단골님",
           "productName": "특제 양념 제육볶음·쭈삼불고기 (반조리)",
           "rating": 5,
-          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+          "imageUrl": "/images/mamacook/jjusam.jpg",
           "content": "집에서 10분만 볶으면 불향 나는 메인 요리가 완성돼서 평일 저녁 걱정이 없네요!",
           "likes": 38,
           "createdAt": "2026-12-09"
@@ -242,8 +242,8 @@
     "community": {
       "enabled": true,
       "badge": "STORY & INQUIRY",
-      "title": "마마쿡 새소식 · 메뉴 · 창업 문의",
-      "subtitle": "오늘의 반찬 공지, 맛있게 먹는 팁, 단체 주문 및 성공 창업 상담을 남겨주세요.",
+      "title": "마마쿡 새소식 · 메뉴 · 고객 문의",
+      "subtitle": "오늘의 반찬 공지, 맛있게 먹는 팁, 단체 주문 및 상품 문의를 남겨주세요.",
       "enableFreeBoard": true,
       "enableNotice": true,
       "enableQna": true
@@ -264,19 +264,19 @@
         },
         {
           "id": "faq-mc3",
-          "question": "가맹 창업 문의나 대량 주문 상담은 어디로 하면 되나요?",
-          "answer": "대표전화 1544-3028로 연락주시거나 하단 커뮤니티의 '1:1 문의' 게시판에 남겨주시면 창업절차·비용 및 본사 지원 혜택을 친절하게 안내해 드립니다."
+          "question": "대량 주문이나 단체 예약 상담은 어디로 하면 되나요?",
+          "answer": "가까운 운영 지점(롯데미아점 02-944-2807 / 미사점 031-793-3257 / 롯데구리점 백화점 대표 031-550-7114)으로 연락주시거나 하단 '1:1 문의' 게시판에 남겨주시면 수량·일정 및 픽업 안내를 친절하게 도와드립니다."
         }
       ]
     }
   },
   "company": {
-    "companyName": "(주)마마쿡",
-    "ceoName": "신종일",
-    "businessNumber": "787-86-00552",
-    "phone": "1544-3028",
-    "address": "경기도 포천시 내촌면 금강로 2494 (Fax: 031-534-3232)",
-    "hours": "본사·창업 상담 09:00 - 18:00 (매장별 영업시간 상이)",
+    "companyName": "마마쿡 롯데미아점 · 롯데구리점 · 미사점",
+    "ceoName": "대표자명 입력 필요",
+    "businessNumber": "가맹점 사업자등록번호 입력 필요",
+    "phone": "롯데미아점 02-944-2807 · 미사점 031-793-3257",
+    "address": "롯데미아점(서울 강북구 도봉로 62 B2) · 롯데구리점(구리시 경춘로 261 지하층) · 미사점(하남시 미사강변대로 212)",
+    "hours": "매장별 영업시간 상이 (백화점 입점 매장은 백화점 휴점일 기준)",
     "instagram": "@mamacook_official"
   }
 }

@@ -13,14 +13,14 @@ export const EN_BOARD_POSTS: Record<string, TranslatedBoardPost> = {
   'post-1': {
     title: '[Notice] MAMA COOK Membership & Daily Fresh Menu Guide',
     content:
-      "Welcome to MAMA COOK — Your Home-Style Banchan Shop!\n\n1) Every morning, we freshly prepare 200–300 side dishes in open kitchens.\n2) First-time member signup: Receive seasonal menu updates & secret coupon texts.\n3) Franchise & bulk order consultation: 1544-3028\n\nThank you for letting us bring healthy, home-style meals to your table.",
-    author_name: 'MAMA COOK HQ',
+      "Welcome to MAMA COOK Lotte Mia · Lotte Guri · Misa!\n\n1) Every morning, we freshly prepare 200–300 side dishes in open kitchens.\n2) First-time member signup: Receive seasonal menu updates & secret coupon texts.\n3) Bulk orders & inquiries: Lotte Mia 02-944-2807 · Misa 031-793-3257\n\nThank you for letting us bring healthy, home-style meals to your table.",
+    author_name: 'MAMA COOK Mia · Guri · Misa',
   },
   'post-2': {
     title: 'Seasonal Namul, Soups & Stews Fresh Packing Notice',
     content:
-      'Seasonal namul, braised dishes, spicy beef soup (Yukgaejang), and pork kimchi stew made with verified farm-sourced ingredients are cooked fresh every morning. For bulk orders or franchise inquiries, please leave a post in the 1:1 Inquiry tab below!',
-    author_name: 'MAMA COOK HQ',
+      'Seasonal namul, braised dishes, spicy beef soup (Yukgaejang), and pork kimchi stew made with verified farm-sourced ingredients are cooked fresh every morning. For bulk orders or product questions, please leave a post in the 1:1 Inquiry tab below!',
+    author_name: 'MAMA COOK Mia · Guri · Misa',
   },
   'post-3': {
     title: 'Can I pre-order Japchae, Pork Bulgogi & Jeon sets for a family gathering?',
@@ -29,12 +29,6 @@ export const EN_BOARD_POSTS: Record<string, TranslatedBoardPost> = {
     author_name: 'Minjae Park',
     reply_content:
       'Hello Minjae! Yes, group pre-orders are available and will be prepared fresh right before your pickup time. We sent detailed instructions to the phone number you provided. Thank you!',
-  },
-  'post-4': {
-    title: 'Inquiry about franchise procedures and startup costs',
-    content:
-      'I am considering opening a MAMA COOK store in a residential neighborhood. Could I receive information about Central Culinary Center support and estimated startup costs?',
-    author_name: 'Seoyoon Lee',
   },
   'post-free-1': {
     title: 'Easy ways to enjoy MAMA COOK Hanwoo beef bone broth!',
@@ -49,7 +43,7 @@ export const EN_BOARD_POSTS: Record<string, TranslatedBoardPost> = {
         content: 'I tried simmering it with dried cabbage greens last week — so rich and delicious!',
       },
       'cmt-2': {
-        author_name: 'MAMA COOK HQ',
+        author_name: 'MAMA COOK Mia · Guri · Misa',
         content: 'Thank you both for your love and support! We will keep preparing wholesome dishes every day 😊',
       },
     },
@@ -104,13 +98,6 @@ export const EN_POPUPS: Record<string, TranslatedPopup> = {
     content:
       'From Nature to Table — Home-Style Banchan Shop MAMA COOK!\nRegister now to receive seasonal menu alerts and member-only coupons.',
     button_text: "Explore Today's Menu",
-  },
-  'pop-2': {
-    badge: 'Franchise Inquiry',
-    title: 'Partner with MAMA COOK · Franchise Line 1544-3028',
-    content:
-      'Direct ingredient pricing, transparent costs, and 100% shared flagship know-how!\nReach out anytime to learn about opening a MAMA COOK store.',
-    button_text: 'Visit News & Inquiry',
   },
 };
 

@@ -1059,12 +1059,12 @@ export default function StorefrontStudio({
                       id={`product-card-${prod.id}`}
                       className="group flex flex-col"
                     >
-                      <div className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-slate-100">
+                      <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#EAE8E4]">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={prod.imageUrl}
                           alt={prod.name}
-                          className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                          className="h-full w-full object-cover object-right-bottom transition duration-700 group-hover:scale-105"
                         />
                         <div className="absolute left-3 top-3 flex flex-wrap items-center gap-1.5">
                           <StudioIndexBadge
@@ -2726,6 +2726,122 @@ export default function StorefrontStudio({
             </div>
           </section>
         )}
+
+        {/* 6-0. 운영 지점 안내 (롯데미아점 · 롯데구리점 · 미사점) */}
+        <section
+          id="stores"
+          className={`border-t py-14 sm:py-20 ${layoutStyle === 'editorial'
+            ? 'border-stone-300 bg-[#F2EEE4]'
+            : 'border-slate-100 bg-slate-50/70'
+            }`}
+        >
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="mb-8 text-center sm:mb-10">
+              <span
+                className="inline-block rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white"
+                style={{ backgroundColor: primary }}
+              >
+                {isEn ? 'OUR STORES' : '운영 지점 안내'}
+              </span>
+              <h2 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
+                {isEn
+                  ? 'Visit Our 3 MAMA COOK Locations'
+                  : '마마쿡 롯데미아점 · 롯데구리점 · 미사점'}
+              </h2>
+              <p className="mt-2 text-sm text-slate-500">
+                {isEn
+                  ? 'Fresh side dishes cooked every morning across all three branches.'
+                  : '세 곳 모두 매일 아침 신선하게 조리한 건강한 반찬으로 기다리고 있습니다.'}
+              </p>
+            </div>
+
+            <div className="grid gap-5 md:grid-cols-3">
+              {[
+                {
+                  no: '01',
+                  name: isEn ? 'Lotte Mia Branch' : '마마쿡 롯데미아점',
+                  badge: isEn ? 'Lotte Dept. Store' : '롯데백화점 입점',
+                  address: isEn
+                    ? 'B2, Lotte Dept. Store Mia, 62 Dobong-ro, Gangbuk-gu, Seoul'
+                    : '서울특별시 강북구 도봉로 62, 롯데백화점 미아점 지하 2층',
+                  phone: '02-944-2807',
+                  phoneNote: '',
+                  mapUrl: 'https://map.naver.com/p/search/' + encodeURIComponent('마마쿡 롯데백화점 미아점'),
+                },
+                {
+                  no: '02',
+                  name: isEn ? 'Lotte Guri Branch' : '마마쿡 롯데구리점',
+                  badge: isEn ? 'Lotte Dept. Store' : '롯데백화점 입점',
+                  address: isEn
+                    ? 'B1, Lotte Dept. Store Guri, 261 Gyeongchun-ro, Guri-si, Gyeonggi-do'
+                    : '경기도 구리시 경춘로 261, 롯데백화점 구리점 지하층',
+                  phone: '031-550-7114',
+                  phoneNote: isEn ? '(Dept. Store Main)' : '(백화점 대표번호)',
+                  mapUrl: 'https://map.naver.com/p/search/' + encodeURIComponent('마마쿡 롯데백화점 구리점'),
+                },
+                {
+                  no: '03',
+                  name: isEn ? 'Misa Branch' : '마마쿡 미사점',
+                  badge: isEn ? 'Direct Street Store' : '로드샵 매장',
+                  address: isEn
+                    ? '212 Misagangbyeon-daero, Hanam-si, Gyeonggi-do'
+                    : '경기도 하남시 미사강변대로 212 (망월동)',
+                  phone: '031-793-3257',
+                  phoneNote: '',
+                  mapUrl: 'https://map.naver.com/p/search/' + encodeURIComponent('마마쿡 미사점'),
+                },
+              ].map((branch) => (
+                <div
+                  key={branch.no}
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition hover:shadow-md"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className="text-xs font-extrabold tracking-widest"
+                        style={{ color: primary }}
+                      >
+                        STORE {branch.no}
+                      </span>
+                      <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
+                        {branch.badge}
+                      </span>
+                    </div>
+                    <h3 className="mt-2.5 text-lg font-bold text-slate-900">{branch.name}</h3>
+                    <div className="mt-4 space-y-2 text-xs leading-relaxed text-slate-600">
+                      <p className="flex items-start gap-2">
+                        <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+                        <span>{branch.address}</span>
+                      </p>
+                      <p className="flex items-center gap-2">
+                        <Phone className="h-4 w-4 shrink-0 text-slate-400" />
+                        <a
+                          href={`tel:${branch.phone}`}
+                          className="font-semibold text-slate-800 hover:underline"
+                        >
+                          {branch.phone}
+                        </a>
+                        {branch.phoneNote && (
+                          <span className="text-[11px] text-slate-400">{branch.phoneNote}</span>
+                        )}
+                      </p>
+                    </div>
+                  </div>
+
+                  <a
+                    href={branch.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-800 transition hover:bg-slate-100"
+                  >
+                    {isEn ? 'View on Naver Map' : '네이버 지도에서 보기'}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* 6-1. 하단 사업자 푸터 */}
         <footer

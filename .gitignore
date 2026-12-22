@@ -34,3 +34,6 @@ next-env.d.ts
 .gadoory-connected.json
 .gadoory-marker-*.json
 
+# local API key notes (절대 GitHub에 올리지 마세요!)
+APIKey_*.txt
+

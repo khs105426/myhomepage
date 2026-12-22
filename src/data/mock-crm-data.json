@@ -375,18 +375,6 @@
       "theme": "emerald",
       "is_active": true,
       "created_at": "2026-12-22T09:00:00+09:00"
-    },
-    {
-      "id": "pop-2",
-      "badge": "창업 상담 안내",
-      "title": "착한 프랜차이즈 마마쿡 성공 창업 상담 1544-3028",
-      "content": "식재료 최적가 제공, 제품 원가 공개, 직영점 노하우 100% 공유!\n창업 절차와 비용이 궁금하시면 언제든 문의해 주세요.",
-      "image_url": "",
-      "button_text": "소식·문의 게시판 확인하기",
-      "link_url": "#board",
-      "theme": "light",
-      "is_active": false,
-      "created_at": "2026-12-20T11:00:00+09:00"
     }
   ],
   "boardPosts": [
@@ -394,8 +382,8 @@
       "id": "post-1",
       "type": "notice",
       "title": "[필독] 마마쿡 공식 단골 멤버십 & 오늘의 반찬 안내",
-      "content": "안녕하세요! 반찬 담아가는 곳 마마쿡(MAMA COOK)을 찾아주셔서 진심으로 감사합니다.\n\n1) 매일 아침 오픈 주방에서 200~300여 가지 반찬을 신선하게 조리합니다.\n2) 첫 단골 등록 시: 제철 메뉴 소식 및 게릴라 할인 쿠폰 문자 발송\n3) 가맹 창업 및 단체 주문 상담: 1544-3028\n\n언제나 어머니의 마음으로 건강한 식탁을 책임지겠습니다.",
-      "author_name": "마마쿡 본사",
+      "content": "안녕하세요! 마마쿡 롯데미아점·롯데구리점·미사점을 찾아주셔서 진심으로 감사합니다.\n\n1) 매일 아침 오픈 주방에서 200~300여 가지 반찬을 신선하게 조리합니다.\n2) 첫 단골 등록 시: 제철 메뉴 소식 및 게릴라 할인 쿠폰 문자 발송\n3) 단체 주문 및 이용 상담: 롯데미아점 02-944-2807 · 미사점 031-793-3257\n\n언제나 어머니의 마음으로 건강한 식탁을 책임지겠습니다.",
+      "author_name": "마마쿡 롯데미아·롯데구리·미사점",
       "author_phone": "",
       "is_pinned": true,
       "reply_content": null,
@@ -407,8 +395,8 @@
       "id": "post-2",
       "type": "notice",
       "title": "제철 나물·국·찌개 신메뉴 입고 및 신선 포장 안내",
-      "content": "검증된 산지의 제철 식재료로 만든 나물·무침·조림과 얼큰 육개장, 돼지고기 김치찌개가 매일 오전 매장에서 신선하게 준비됩니다. 대량 주문이나 창업 상담은 아래 고객 문의 탭에 남겨주세요!",
-      "author_name": "마마쿡 본사",
+      "content": "검증된 산지의 제철 식재료로 만든 나물·무침·조림과 얼큰 육개장, 돼지고기 김치찌개가 매일 오전 매장에서 신선하게 준비됩니다. 대량 주문이나 상품 문의는 아래 고객 문의 탭에 남겨주세요!",
+      "author_name": "마마쿡 롯데미아·롯데구리·미사점",
       "author_phone": "",
       "is_pinned": false,
       "reply_content": null,
@@ -428,19 +416,6 @@
       "replied_at": "2026-12-19T16:30:00+09:00",
       "views": 31,
       "created_at": "2026-12-19T15:10:00+09:00"
-    },
-    {
-      "id": "post-4",
-      "type": "inquiry",
-      "title": "신규 매장 가맹 창업 절차와 비용 상담 받고 싶습니다.",
-      "content": "수도권 주거 상권에 마마쿡 반찬가게 창업을 고민 중입니다. 중앙조리센터 지원 범위와 초기 창업 비용 안내를 받아볼 수 있을까요?",
-      "author_name": "이서윤",
-      "author_phone": "010-7744-8822",
-      "is_pinned": false,
-      "reply_content": null,
-      "replied_at": null,
-      "views": 18,
-      "created_at": "2026-12-21T11:05:00+09:00"
     },
     {
       "id": "post-free-1",
@@ -463,7 +438,7 @@
         },
         {
           "id": "cmt-2",
-          "author_name": "마마쿡 본사",
+          "author_name": "마마쿡 롯데미아·롯데구리·미사점",
           "content": "항상 사랑해 주셔서 감사합니다! 앞으로도 건강한 반찬으로 보답하겠습니다 😊",
           "is_admin": true,
           "created_at": "2026-12-21T16:05:00+09:00"
@@ -513,7 +488,7 @@
           "created_at": "2026-12-21T19:20:00+09:00"
         }
       ],
-      "image_url": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80",
+      "image_url": "/images/mamacook/yukgaejang.jpg",
       "rating": 5,
       "product_name": "진한 얼큰 육개장 (600g)",
       "created_at": "2026-12-21T16:30:00+09:00"
@@ -530,7 +505,7 @@
       "replied_at": null,
       "views": 21,
       "likes": 7,
-      "image_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=900&q=85",
+      "image_url": "/images/mamacook/gosari.jpg",
       "rating": 5,
       "product_name": "제철 모둠 나물·무침 3종 세트",
       "created_at": "2026-12-20T10:15:00+09:00"
@@ -602,10 +577,10 @@
     },
     {
       "date": "2026-12-22",
-      "visitors": 2,
-      "pageViews": 2,
+      "visitors": 7,
+      "pageViews": 7,
       "mobile": 0,
-      "desktop": 2
+      "desktop": 7
     }
   ],
   "productClicks": [
